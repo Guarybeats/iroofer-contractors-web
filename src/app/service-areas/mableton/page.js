@@ -43,24 +43,16 @@ const sections = [
     ],
   },
   {
-    id: 'roof-repair',
-    h2: 'Roof repair in Mableton',
-    paras: [
-      'Most Mableton calls are not storms. They are a stain on a bedroom ceiling, a drip around a bathroom vent, or shingles in the yard after a windy night. Pipe boots, step flashing, valleys and lifted shingles fail on their own schedule, and they are usually fixable without a new roof.',
-      'We trace the leak to its source, show you photos, and give you a written repair scope. If repair is the honest answer, that is what we quote. How we scope repairs is laid out on [roof repair services](/roof-repair-dallas-ga/), and [roof leak repair](/roof-leak-repair-dallas-ga/) covers tracking down stubborn leaks.',
-    ],
-  },
-  {
     h2: 'Storm and hail damage, and insurance help',
     paras: [
       'Storms tracking northeast out of Douglas County cross south Cobb on their way toward the river, and wind, hail and limb strikes here are often partial: one or two slopes, a ridge, a dented vent. That kind of loss is easy to miss from the ground and easy to under-document.',
-      'After a storm we inspect free, tarp when the roof is open, and document with dated photos, soft-metal checks and a written scope. We can meet your adjuster on the roof when you file. If the damage will not support a claim, we say so and quote the repair. Details: [storm damage roof repair](/storm-damage-roof-repair-dallas-ga/), [hail damage inspections](/hail-damage-roof-repair-dallas-ga/) and [roof insurance claims help](/services/roof-insurance-claims/).',
+      'After a storm we inspect free, tarp when the roof is open, and document with dated photos, soft-metal checks and a written scope. We can meet your adjuster on the roof when you file. If the damage will not support a claim, we say so and quote the repair. Details: [storm damage roof repair in Mableton](/storm-damage-roof-repair-mableton/), [hail damage inspections](/hail-damage-roof-repair-dallas-ga/) and [roof insurance claims help](/services/roof-insurance-claims/).',
     ],
   },
   {
     h2: 'Replacement and gutters',
     paras: [
-      'When a roof is past honest repair we do a full tear-off, check the deck, and install architectural shingles. As an Owens Corning Contractor Rewards Member, we install Owens Corning shingles when they fit the house and the budget. See [roof replacement](/roof-replacement-dallas-ga/).',
+      'When a roof is past honest repair we do a full tear-off, check the deck, and install architectural shingles. As an Owens Corning Contractor Rewards Member, we install Owens Corning shingles when they fit the house and the budget. See [roof replacement in Mableton](/roof-replacement-mableton/).',
       'Mableton has a lot of mature hardwoods along its creeks and older streets, which means gutters that fill fast in the fall. Clogged or back-pitched gutters push water under the shingle edge and down the fascia. We clean, re-hang, and replace gutters and downspouts — see [gutter repair and replacement](/gutter-repair-replacement-dallas-ga/).',
     ],
   },
@@ -99,9 +91,9 @@ const faq = [
 ];
 
 const relatedLinks = [
-  { href: '/roof-repair-dallas-ga/', label: 'Roof repair' },
-  { href: '/roof-replacement-dallas-ga/', label: 'Roof replacement' },
-  { href: '/storm-damage-roof-repair-dallas-ga/', label: 'Storm damage roof repair' },
+  { href: '/service-areas/mableton/#roof-repair', label: 'Roof repair in Mableton' },
+  { href: '/roof-replacement-mableton/', label: 'Roof replacement in Mableton' },
+  { href: '/storm-damage-roof-repair-mableton/', label: 'Storm damage roof repair in Mableton' },
   { href: '/hail-damage-roof-repair-dallas-ga/', label: 'Hail damage inspection' },
   { href: '/services/roof-insurance-claims/', label: 'Insurance claims help' },
   { href: '/gutter-repair-replacement-dallas-ga/', label: 'Gutter repair & replacement' },

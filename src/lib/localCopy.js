@@ -39,6 +39,7 @@
 //   IRC R907.4 — a roof already carrying three layers must be torn to the deck.
 
 import { additions } from './localCopyAdditions';
+import { newTownCopy } from './localCopyNewTowns';
 
 export const cityFacts = {
   'dallas-ga':      { name: 'Dallas',        county: 'Paulding County' },
@@ -1152,5 +1153,15 @@ for (const [svc, byCity] of Object.entries(additions)) {
       e.sections.splice(at, 0, ...a.sections);
     }
     if (a.faq) e.faq = [...(e.faq || []), ...a.faq];
+  }
+}
+
+// ─────────────────────────────────────────────────────────── NEW TOWNS (Nov 30, 2026)
+// Mableton, Lithia Springs, Roswell, Alpharetta, Canton. See localCopyNewTowns.js.
+// roof-repair entries render on the city hub (#roof-repair); no /roof-repair-<town>/ pages.
+for (const [svc, byCity] of Object.entries(newTownCopy)) {
+  for (const [city, entry] of Object.entries(byCity)) {
+    if (localCopy[svc][city]) throw new Error(`localCopyNewTowns: ${svc}/${city} already exists`);
+    localCopy[svc][city] = entry;
   }
 }
