@@ -43,24 +43,16 @@ const sections = [
     ],
   },
   {
-    id: 'roof-repair',
-    h2: 'Roof repair in Lithia Springs',
-    paras: [
-      'A lot of Lithia Springs homes were built decades ago along Bankhead Highway, Lee Road and Thornton Road, with newer subdivisions filled in around them. On older roofs we see cracked pipe boots, worn valleys, flashing that was caulked instead of stepped, and earlier repairs that never matched. Many of these are repairable without replacing the whole roof.',
-      'We find where the water is getting in, photograph it, and give you a written repair scope. More on our approach: [roof repair services](/roof-repair-dallas-ga/) and [roof leak repair](/roof-leak-repair-dallas-ga/).',
-    ],
-  },
-  {
     h2: 'Storm and hail damage along the I-20 corridor',
     paras: [
       'Spring and summer storms that build west of Atlanta often run the I-20 corridor straight through Douglas County. Straight-line wind lifts shingles and ridge caps, hail bruises shingles and dents vents, and falling limbs punch through decking. Some of it shows right away; some shows up as a leak weeks later.',
-      'We inspect free after a storm, tarp an open roof, and document with dated photos, soft-metal checks and a written scope. We can meet your adjuster on site when you file, and we tell you plainly when a claim will not hold. See [storm damage roof repair](/storm-damage-roof-repair-dallas-ga/), [hail damage inspections](/hail-damage-roof-repair-dallas-ga/) and [roof insurance claims help](/services/roof-insurance-claims/).',
+      'We inspect free after a storm, tarp an open roof, and document with dated photos, soft-metal checks and a written scope. We can meet your adjuster on site when you file, and we tell you plainly when a claim will not hold. See [storm damage roof repair in Lithia Springs](/storm-damage-roof-repair-lithia-springs/), [hail damage inspections](/hail-damage-roof-repair-dallas-ga/) and [roof insurance claims help](/services/roof-insurance-claims/).',
     ],
   },
   {
     h2: 'Full replacement when repair is not the honest answer',
     paras: [
-      'When the roof is worn out, we tear off to the deck, replace damaged wood you can see in photos, and install architectural shingles with new underlayment, flashing and ventilation. As an Owens Corning Contractor Rewards Member, we install Owens Corning shingles when they fit the house. Details on [roof replacement](/roof-replacement-dallas-ga/). Nearby: [roofing in Douglasville](/service-areas/douglasville/) and [roofing in Austell](/service-areas/austell/).',
+      'When the roof is worn out, we tear off to the deck, replace damaged wood you can see in photos, and install architectural shingles with new underlayment, flashing and ventilation. As an Owens Corning Contractor Rewards Member, we install Owens Corning shingles when they fit the house. Details on [roof replacement in Lithia Springs](/roof-replacement-lithia-springs/). Nearby: [roofing in Douglasville](/service-areas/douglasville/) and [roofing in Austell](/service-areas/austell/).',
     ],
   },
 ];
@@ -98,9 +90,9 @@ const faq = [
 ];
 
 const relatedLinks = [
-  { href: '/roof-repair-dallas-ga/', label: 'Roof repair' },
-  { href: '/roof-replacement-dallas-ga/', label: 'Roof replacement' },
-  { href: '/storm-damage-roof-repair-dallas-ga/', label: 'Storm damage roof repair' },
+  { href: '/service-areas/lithia-springs/#roof-repair', label: 'Roof repair in Lithia Springs' },
+  { href: '/roof-replacement-lithia-springs/', label: 'Roof replacement in Lithia Springs' },
+  { href: '/storm-damage-roof-repair-lithia-springs/', label: 'Storm damage roof repair in Lithia Springs' },
   { href: '/hail-damage-roof-repair-dallas-ga/', label: 'Hail damage inspection' },
   { href: '/services/roof-insurance-claims/', label: 'Insurance claims help' },
   { href: '/gutter-repair-replacement-dallas-ga/', label: 'Gutter repair & replacement' },
