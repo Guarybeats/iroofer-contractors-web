@@ -24,9 +24,9 @@ import { FaqSchema } from '@/components/LocalSeo';
 const PATH = '/hail-damage-roof-repair-dallas-ga';
 
 export const metadata = seo({
-  title: 'Hail Damage Roof Repair & Inspection Dallas GA | iRoofer',
+  title: 'Hail Damage Roof Repair in Dallas, Georgia | iRoofer',
   description:
-    'Hail damage roof repair and free inspection in Dallas, GA and Paulding County. Photo documentation and honest insurance claim help. Call (470) 236-1410.',
+    'Hail damage roof repair and free inspection in Dallas, Georgia and Paulding County. Photo documentation and honest claim help. Call (470) 236-1410.',
   path: PATH,
 });
 
@@ -83,6 +83,10 @@ const faqs = [
     a: 'There is no single number that applies to every roof. Adjusters commonly mark a test square on each slope and count the hail hits that broke or bruised the shingle, then decide whether a slope can be repaired or should be replaced. The threshold varies by insurer and policy. Damage across several slopes, or shingles that can no longer be matched, often points toward replacement; isolated hits usually mean a repair.',
   },
   {
+    q: 'Should I repair or replace a hail-damaged roof in Georgia?',
+    a: 'Repair when the hits are limited to a few spots or one slope and the rest of the roof is sound. Replacement makes sense when damage is spread across several slopes, the roof was already worn, the decking is soft, or the shingles can no longer be matched. Our guide to hail damage in Georgia, repair or replace, walks through each question.',
+  },
+  {
     q: 'What does hail damage look like on a roof?',
     a: 'On asphalt shingles, hail leaves dark, roughly round spots where granules were knocked off, sometimes with a soft, bruised feel or a crack. From the ground, look for dented gutters, downspouts, vents and AC fins, granules washing out of the downspouts, and torn screens. Blistering and normal aging can look similar, so we photograph each finding during a free hail damage roof inspection.',
   },
@@ -115,6 +119,7 @@ const relatedLinks = [
   { href: '/roof-repair-dallas-ga/', label: 'Roof repair in Dallas GA' },
   { href: '/emergency-roof-repair-dallas-ga/', label: 'Emergency roof repair and tarping' },
   { href: '/services/roof-insurance-claims/', label: 'Roof insurance claims help' },
+  { href: '/blog/hail-damage-repair-or-replace-georgia/', label: 'Hail damage in Georgia: repair or replace?' },
   { href: '/storm-damage-roof-repair-hiram/', label: 'Storm damage repair in Hiram' },
   { href: '/storm-damage-roof-repair-powder-springs/', label: 'Storm damage repair in Powder Springs' },
   { href: '/storm-damage-roof-repair-acworth/', label: 'Storm damage repair in Acworth' },
@@ -171,7 +176,7 @@ export default function HailDamagePage() {
               </Link>
               <span className="eyebrow dark" style={{ marginTop: 16, display: 'inline-block' }}>Dallas, GA &amp; Paulding County</span>
               <h1 style={{ fontSize: 'clamp(2.4rem,5vw,4rem)', fontWeight: 900, lineHeight: 1.02, marginTop: 8 }}>
-                Hail Damage Roof Repair in Dallas, GA
+                Hail Damage Roof Repair in Dallas, Georgia
               </h1>
               <p style={{ color: '#52606b', fontSize: '1.1rem', marginTop: 14, maxWidth: 680, lineHeight: 1.7 }}>
                 Book a free hail damage roof inspection in Dallas ZIP codes 30132 and 30157 and across Paulding County, including Hiram. iRoofer Contractors is a family-owned roofer based in Dallas, GA 30157. After a storm we inspect your roof, photograph exactly what we find, and tell you plainly whether it looks like an insurance claim, a simple hail damage roof repair, or nothing to worry about.
@@ -231,6 +236,9 @@ export default function HailDamagePage() {
             </p>
             <p style={p}>
               On an insurance claim, the adjuster decides what the policy pays for. Adjusters commonly mark a test square on each slope and count the hits that broke or bruised the shingle, and the number that leads to a slope or full replacement varies by insurer and policy. There is no single count that applies to every roof, so be cautious of anyone who promises a free new roof before an adjuster has seen it.
+            </p>
+            <p style={p}>
+              For the full decision, slope by slope, read <Link href="/blog/hail-damage-repair-or-replace-georgia/" style={a}>hail damage in Georgia: repair or replace your roof?</Link> It covers what hail damage looks like on asphalt shingles, when a repair is enough, and what photos your adjuster needs.
             </p>
             <p style={p}>
               When a roof does need replacing, shingles are installed by an Owens Corning Contractor Rewards member. See our <Link href="/roof-replacement-dallas-ga/" style={a}>roof replacement in Dallas, GA</Link> page for how a full replacement works.
