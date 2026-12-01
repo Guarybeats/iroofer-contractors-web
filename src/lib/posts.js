@@ -2,6 +2,30 @@
 // and the RelatedPosts component. Keep in sync with src/app/blog/<slug>/page.js.
 export const posts = [
   {
+    slug: 'reroofing-vs-tear-off',
+    title: "Reroofing vs. Full Tear-Off: What It Means and When It's Allowed",
+    date: 'December 2026',
+    excerpt: "Reroofing can mean a new roof or new shingles over the old ones. What each means, when the code says the old roof has to come off, and why we tear off to the deck.",
+    readTime: '6 min read',
+    category: 'Homeowner Guide',
+  },
+  {
+    slug: 'small-roof-repairs',
+    title: "Small Roof Repairs We Handle (and When Small Isn't Small)",
+    date: 'December 2026',
+    excerpt: "Pipe boots, a few shingles, flashing, vents and nail pops: the small roof repairs we take on, and the signs that a small job is bigger than it looks.",
+    readTime: '5 min read',
+    category: 'Repairs',
+  },
+  {
+    slug: 'shingle-repair-missing-lifted-shingles',
+    title: 'Shingle Roof Repair: Fixing Missing, Lifted and Creased Shingles',
+    date: 'December 2026',
+    excerpt: "Missing, lifted or creased shingles are usually a repair, not a new roof. How we replace and seal them, how matching works, and when it is more than a shingle repair.",
+    readTime: '5 min read',
+    category: 'Repairs',
+  },
+  {
     slug: 'how-to-choose-storm-damage-roofer',
     title: "How to Choose a Storm Damage Roofer After a Georgia Storm",
     date: 'November 2026',

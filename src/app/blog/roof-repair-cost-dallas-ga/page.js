@@ -14,9 +14,9 @@ export const metadata = {
     images: [{ url: OG_IMAGE, alt: 'New roof on a home by iRoofer Contractors', width: 1200, height: 630 }],
     url: 'https://iroofercontractors.com/blog/roof-repair-cost-dallas-ga/',
   },
-  title: 'Roof Repair Cost in Dallas, GA: What Changes It | iRoofer',
+  title: 'Roof Repair Cost Dallas, GA: What Sets the Price | iRoofer',
   description:
-    'What drives roof repair cost around Dallas, GA: leak source, access, decking, materials. No price lists. Free inspection, written figure: (470) 236-1410.',
+    'What sets roof repair prices in Dallas, GA: damage, access, materials, slope and scope, in one table. No price list. Free inspection: (470) 236-1410.',
 };
 
 const post = {
@@ -26,6 +26,15 @@ const post = {
   readTime: '6 min read',
   category: 'Cost Guide',
 };
+
+const cell = { padding: '6px', verticalAlign: 'top' };
+const factors = [
+  ['Extent of the damage', 'How many spots failed, and whether water reached the decking or attic', 'One failed part is a smaller job than wear across a slope or wet wood underneath'],
+  ['Access', 'Height, lot, landscaping, fences, and whether the roof is safe to walk', 'Harder access means more setup and safety equipment'],
+  ['Materials', 'Shingle type and color match, flashing, pipe boots, underlayment, decking', 'Discontinued shingles can mean reworking more area so the repair blends in'],
+  ['Roof slope', 'How steep the roof is', 'Steeper roofs need more safety setup and move slower'],
+  ['Scope of work', 'Flashing reset, a shingle section, a full valley, or a tarp first', 'The written scope lists each item so you can see what drives the price'],
+];
 
 export default function BlogPostPage() {
   return (
@@ -57,6 +66,9 @@ export default function BlogPostPage() {
 
           <div className="post-body rv">
             <p>
+              <strong>Short answer:</strong> roof repair cost in Dallas, GA depends on what failed, how much of the roof it affects, how hard it is to reach, and whether the decking underneath is damaged. We don’t publish prices; you get a written figure after a free inspection.
+            </p>
+            <p>
               Most people want a rough idea of what a repair will cost before they call. Fair enough. The honest
               answer: the number moves with what failed, how hard it is to reach, whether the decking is soft, and
               whether you’re fixing one pipe boot or a whole slope. This guide covers the cost factors. If you already
@@ -76,6 +88,24 @@ export default function BlogPostPage() {
               Five things move a repair price more than anything else. We look at each one during the inspection and
               put them in the written scope so you can see why the number is what it is.
             </p>
+            <table style={{ width: '100%', borderCollapse: 'collapse', margin: '16px 0' }}>
+              <thead>
+                <tr style={{ borderBottom: '2px solid #ddd' }}>
+                  <th style={{ padding: '8px', textAlign: 'left' }}>Price factor</th>
+                  <th style={{ padding: '8px', textAlign: 'left' }}>What we look at</th>
+                  <th style={{ padding: '8px', textAlign: 'left' }}>How it moves the price</th>
+                </tr>
+              </thead>
+              <tbody>
+                {factors.map(([k, look, why], i) => (
+                  <tr key={k} style={i < factors.length - 1 ? { borderBottom: '1px solid #eee' } : undefined}>
+                    <td style={cell}><strong>{k}</strong></td>
+                    <td style={cell}>{look}</td>
+                    <td style={cell}>{why}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
             <h3>1. Extent of the damage</h3>
             <p>
               One cracked pipe boot is a different job from scattered storm wear across two slopes. How many spots

@@ -16,7 +16,7 @@ export const metadata = {
   },
   title: "How to Choose a Storm Damage Roofer | Dallas, GA | iRoofer",
   description:
-    "After a Georgia storm, how do you pick a roofer you can trust? Questions to ask, red flags to avoid, and what a good inspection looks like. Free inspection.",
+    "After a Georgia storm, how do you pick a storm damage roofer you can trust? Questions to ask, red flags to avoid, and what a good inspection looks like.",
 };
 
 const post = {
@@ -47,6 +47,9 @@ export default function BlogPostPage() {
             </p>
             <p>
               iRoofer Contractors is a family-owned crew based in Dallas, GA since 2019. Call <a href={`tel:${brand.phone}`}>{brand.phone}</a> or <Link href="/contact/" style={{ color: 'var(--orange)', fontWeight: 700 }}>request a free inspection</Link>.
+            </p>
+            <p>
+              Need a storm damage roofer in Dallas or Paulding County now? See how we handle <Link href="/storm-damage-roof-repair-dallas-ga/" style={{ color: 'var(--orange)', fontWeight: 700 }}>storm damage roof repair in Dallas, GA</Link>, from the first photos to the finished roof.
             </p>
 
             <h2>Questions to ask any storm damage roofer</h2>

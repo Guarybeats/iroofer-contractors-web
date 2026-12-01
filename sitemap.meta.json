@@ -588,5 +588,17 @@
         "title": "Standing-seam metal roof on a shopping center"
       }
     ]
+  },
+  "/blog/reroofing-vs-tear-off/": {
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  "/blog/small-roof-repairs/": {
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  "/blog/shingle-repair-missing-lifted-shingles/": {
+    "priority": "0.6",
+    "changefreq": "monthly"
   }
 }

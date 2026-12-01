@@ -17,9 +17,9 @@ import { FaqSchema } from '@/components/LocalSeo';
 const PATH = '/roof-leak-repair-dallas-ga';
 
 export const metadata = seo({
-  title: 'Roof Leak Repair Dallas GA | Find & Fix Leaks | iRoofer',
+  title: 'Leaking Roof Repair in Dallas, GA | Find & Fix | iRoofer',
   description:
-    'Roof leak repair in Dallas, GA and Paulding County. We trace the leak to its source, fix it, and show you photos. Free inspection. Call (470) 236-1410.',
+    'Leaking roof repair in Dallas, GA and Paulding County. We trace the leak to its source, fix it, and show you photos. Free inspection: (470) 236-1410.',
   path: PATH,
 });
 
@@ -54,8 +54,8 @@ const faqs = [
     a: 'Start in the attic on a dry day with a flashlight, directly above the ceiling stain, and look for dark wood, wet insulation, or drip marks. Water usually runs along rafters before it drips, so follow the trail uphill. Stay off the roof itself. If you cannot find it, our free inspection traces the leak from the attic to its source on the roof.',
   },
   {
-    q: 'What should I do right now if my roof is leaking?',
-    a: 'Move belongings and electronics out of the way, put a bucket under the drip, and if the ceiling is bulging with water, poke a small hole in the center of the bulge to let it drain into the bucket. Take photos for your records. Then call (470) 236-1410. If water is pouring in, see our emergency roof repair page; we put on an emergency tarp as soon as the schedule and safe access allow.',
+    q: 'My roof is leaking. What steps should I take?',
+    a: '1) Move belongings and electronics out of the way and put a bucket under the drip. 2) If the ceiling is bulging with water, keep people clear and poke a small hole in the center of the bulge to let it drain into the bucket. 3) Turn off power to any light fixture near the wet spot. 4) Stay off the roof, especially when it is wet. 5) Take dated photos of the stain, the drip and anything damaged, for your records and any claim. 6) Call (470) 236-1410 to have the leak traced to its source. If water is pouring in, see our emergency roof repair page; we put on an emergency tarp as soon as the schedule and safe access allow.',
   },
   {
     q: 'How much does roof leak repair cost in Dallas, GA?',
@@ -87,6 +87,7 @@ const relatedLinks = [
   { href: '/storm-damage-roof-repair-dallas-ga/', label: 'Storm damage roof repair' },
   { href: '/hail-damage-roof-repair-dallas-ga/', label: 'Hail damage roof repair' },
   { href: '/blog/skylight-leak-repair-dallas-ga/', label: 'Skylight leak repair guide' },
+  { href: '/blog/water-stain-on-ceiling-roof-leak/', label: 'Water stain on the ceiling: is it the roof?' },
   { href: '/service-areas/hiram/#roof-repair', label: 'Roof repair in Hiram' },
   { href: '/service-areas/powder-springs/#roof-repair', label: 'Roof repair in Powder Springs' },
   { href: '/contact/', label: 'Book a free roof inspection' },
@@ -142,10 +143,10 @@ export default function RoofLeakRepairPage() {
               </Link>
               <span className="eyebrow dark" style={{ marginTop: 16, display: 'inline-block' }}>Dallas, GA &amp; Paulding County</span>
               <h1 style={{ fontSize: 'clamp(2.4rem,5vw,4rem)', fontWeight: 900, lineHeight: 1.02, marginTop: 8 }}>
-                Roof Leak Repair in Dallas, GA
+                Leaking Roof Repair in Dallas, GA
               </h1>
               <p style={{ color: '#52606b', fontSize: '1.1rem', marginTop: 14, maxWidth: 680, lineHeight: 1.7 }}>
-                Water stain on the ceiling? Dripping after every storm? iRoofer Contractors finds where your roof is leaking and fixes it, for homes in Dallas ZIP codes 30132 and 30157, Hiram and across Paulding County. We are a family-owned roofer based in Dallas, GA 30157. The inspection is free, and you see photos of the problem before you decide anything.
+                If your roof is leaking, catch the water, move what you can, stay off the roof, and have a roofer trace the leak to its source. Most leaks come from one failed spot, like a cracked pipe boot, loose flashing or a few damaged shingles, and can be repaired without a new roof. iRoofer Contractors does roof leak repair for homes in Dallas ZIP codes 30132 and 30157, Hiram and across Paulding County. We are a family-owned roofer based in Dallas, GA 30157. The inspection is free, and you see photos of the problem before you decide anything.
               </p>
               <p style={{ color: '#52606b', fontSize: '1rem', marginTop: 14, maxWidth: 680, lineHeight: 1.7 }}>
                 Leak repair is part of our broader Dallas roof repair work. For the main Dallas repair page, go to{' '}
@@ -174,7 +175,7 @@ export default function RoofLeakRepairPage() {
           <div className="rv" style={{ maxWidth: 780, marginBottom: 34 }}>
             <h2 style={h2}>Signs your roof is leaking</h2>
             <p style={p}>
-              A roof leak rarely announces itself with a steady drip. More often it starts as a faint stain that grows a little with every rain, while the decking and insulation above it stay wet. Watch for:
+              A roof leak rarely announces itself with a steady drip. More often it starts as a faint stain that grows a little with every rain, while the decking and insulation above it stay wet. Not every stain is the roof, though; our guide to a <Link href="/blog/water-stain-on-ceiling-roof-leak/" style={a}>water stain on the ceiling</Link> shows how to tell a roof leak from a pipe or condensation. Watch for:
             </p>
             <ul style={ul}>
               {signs.map((s) => (

@@ -12,7 +12,7 @@ import CopySection from '@/components/CopySection';
 import ServiceProcess from '@/components/ServiceProcess';
 
 export const metadata = seo({
-  title: "Storm Damage Roof Repair Dallas GA | Hail & Wind | iRoofer",
+  title: "Storm Damage Roofer & Roof Repair in Dallas, GA | iRoofer",
   description: "Storm damage roof repair in Dallas, GA after wind or hail — photos, tarp if needed, a clear scope and help with your claim. Call (470) 236-1410.",
   path: '/storm-damage-roof-repair-dallas-ga',
 });
@@ -29,6 +29,7 @@ const relatedLinks = [
               { href: '/emergency-roof-repair-dallas-ga/', label: 'Emergency roof repair Dallas GA' },
               { href: '/roof-replacement-dallas-ga/', label: 'Roof replacement in Dallas GA' },
               { href: '/services/roof-insurance-claims/', label: 'Roof insurance claims help' },
+              { href: '/blog/how-to-choose-storm-damage-roofer/', label: 'How to choose a storm damage roofer' },
 
             ];
 

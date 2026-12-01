@@ -10,12 +10,24 @@ import { renderInline } from '@/components/InlineText';
 function faqItem(open){ return 'faq-item' + (open ? ' open' : ''); }
 
 export const metadata = seo({
-  title: 'Roof Insurance Claims Help in Dallas, GA | iRoofer',
+  title: 'Roof Insurance Claim Help | Dallas & Paulding GA | iRoofer',
   description: 'Roof insurance claims help in Dallas, GA — photo documentation, written scopes, and adjuster meetings. Call (470) 236-1410. No guaranteed claim outcomes.',
   path: '/services/roof-insurance-claims',
 });
 
 const faqs = [
+  {
+    q: "What are the steps in a roof insurance claim?",
+    a: "1) Get the roof inspected and photographed so you know whether there is real storm damage. 2) If there is, you report it to your insurance company and ask what your policy requires. 3) The insurer sends an adjuster; we can be on the roof with them if you want us there. 4) You get the adjuster’s estimate, and if you share it, we explain how it compares with the damage we documented. 5) The work is done to a written scope, and you get completion photos and the final invoice for your insurer. Your insurer decides coverage at every step."
+  },
+  {
+    q: "Do you do roof insurance claim work in Paulding County?",
+    a: "Yes. We are based in Dallas, GA and inspect and document storm damage for homeowners across Paulding County, including Dallas and Hiram, and nearby towns. Call (470) 236-1410 for a free inspection."
+  },
+  {
+    q: "Can a roofer negotiate my insurance claim for me?",
+    a: "No. In Georgia, a residential roofing contractor can’t represent you or negotiate your claim; that is you or a public adjuster. What we do is document the damage, write a clear scope, and meet your adjuster on site if you ask."
+  },
   {
     q: "Do you help with the roof insurance claim itself?",
     a: "We inspect the roof, document the damage with photos, and explain the work we propose. We can meet your adjuster on the roof. You file the claim and your insurer decides coverage. We don’t guarantee approval and we aren’t public adjusters."

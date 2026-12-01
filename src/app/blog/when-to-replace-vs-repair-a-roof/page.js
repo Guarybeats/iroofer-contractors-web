@@ -6,9 +6,9 @@ import BlogPostingSchema from '@/components/BlogPostingSchema';
 import { FaqSchema } from '@/components/LocalSeo';
 import { brand } from '@/lib/brand';
 
-const TITLE = 'Roof Repair vs. Replacement: Signs It’s Time | Dallas, GA';
+const TITLE = 'Repair or Replace Your Roof? Roof Repair vs. Replacement';
 const DESC =
-  'Repair or replace? The signs that point each way, why leaks mislead, how age and storm damage factor in — from a family-owned Dallas, GA roofing crew.';
+  'Should you repair or replace your roof? The short answer, a side-by-side decision table, and the signs that point each way, from a Dallas, GA roofer.';
 const URL = 'https://iroofercontractors.com/blog/when-to-replace-vs-repair-a-roof/';
 
 const post = {
@@ -48,6 +48,24 @@ const faqs = [
     q: 'Is it worth repairing an old roof?',
     a: 'Sometimes. If the problem is isolated and the shingles still have life in them, a repair can make sense while you plan ahead. If the roof is showing wear everywhere, repair money tends to be better spent on a replacement.',
   },
+  {
+    q: 'How do I know if my roof needs to be replaced?',
+    a: 'Look for leaks in more than one place, worn or curling shingles on several slopes, heavy granule loss, soft or sagging decking, or storm damage across the whole roof. One of these alone is not always a verdict, so have the roof inspected and ask for photos.',
+  },
+  {
+    q: 'Is it cheaper to repair or replace a roof?',
+    a: 'A repair costs less up front. Replacement can cost less over time when you keep paying to fix the same worn roof. We put a written price on both after an inspection when both are reasonable options, and the choice is yours.',
+  },
+];
+
+const cell = { padding: '6px', verticalAlign: 'top' };
+const decision = [
+  ['Where the damage is', 'One spot or one slope', 'Several slopes or the whole roof'],
+  ['Leaks', 'One leak from one failed part', 'New leaks in different places'],
+  ['Shingles around it', 'Flat, flexible, granules mostly intact', 'Curling, cracking, brittle or bald'],
+  ['Decking', 'Solid', 'Soft or sagging in more than one area'],
+  ['Repair history', 'First problem in a while', 'Repeated repairs on the same roof'],
+  ['Storm damage', 'Scattered hits in one area', 'Hits or lifted shingles on most slopes'],
 ];
 
 export default function BlogPostPage() {
@@ -63,12 +81,33 @@ export default function BlogPostPage() {
             <p className="byline">
               By iRoofer Contractors
             </p>
-            <p className="meta">Updated October 2026 · {post.readTime}</p>
+            <p className="meta">Updated December 2026 · {post.readTime}</p>
             <PriceDisclaimer />
           </div>
 
           <div className="post-body rv">
-            <p><strong>Short answer:</strong> repair when the damage is in one place and the rest of the roof is sound. Replace when problems keep showing up in different places, wear covers more than one slope, or the decking underneath is failing. The rest of this post is how to tell which one you’ve got. It’s what we look at on every inspection around Dallas and Paulding County.</p>
+            <p><strong>Short answer:</strong> repair your roof when the damage is in one place and the rest of the roof is sound. Replace it when problems keep showing up in different places, wear covers more than one slope, or the decking underneath is failing. The rest of this post is how to tell which one you’ve got. It’s what we look at on every inspection around Dallas and Paulding County.</p>
+
+            <h2>Repair or replace: the decision table</h2>
+            <table style={{ width: '100%', borderCollapse: 'collapse', margin: '16px 0' }}>
+              <thead>
+                <tr style={{ borderBottom: '2px solid #ddd' }}>
+                  <th style={{ padding: '8px', textAlign: 'left' }}>What we check</th>
+                  <th style={{ padding: '8px', textAlign: 'left' }}>Points to repair</th>
+                  <th style={{ padding: '8px', textAlign: 'left' }}>Points to replacement</th>
+                </tr>
+              </thead>
+              <tbody>
+                {decision.map(([k, r, x], i) => (
+                  <tr key={k} style={i < decision.length - 1 ? { borderBottom: '1px solid #eee' } : undefined}>
+                    <td style={cell}><strong>{k}</strong></td>
+                    <td style={cell}>{r}</td>
+                    <td style={cell}>{x}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <p>One answer in the right-hand column doesn’t decide it. Two or three usually do. If you’re dealing with hail, see <Link href="/blog/hail-damage-repair-or-replace-georgia/">hail damage: repair or replace</Link>.</p>
 
             <h2>Signs your roof can be repaired</h2>
             <ul>
