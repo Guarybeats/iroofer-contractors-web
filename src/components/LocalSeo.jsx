@@ -160,7 +160,7 @@ export function buildSeoGraph(path) {
     '@type': 'Service',
     name: s.title,
     serviceType: s.title,
-    provider: { '@type': 'RoofingContractor', name: brand.name, '@id': `${brand.url}/#business` },
+    provider: { '@id': `${brand.url}/#business` },
     areaServed: brand.serviceArea.map((c) => c.replace(', GA', '')),
     description: s.summary,
     url: absUrl(servicePath(s.slug)),
