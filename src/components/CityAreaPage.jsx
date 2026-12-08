@@ -71,7 +71,9 @@ export default function CityAreaPage({ city, intro, sections = [], neighborhoods
 
         <div className="cards" style={{ marginTop: 36 }}>
           {services.map((s) => {
-            const combo = city.combo !== false;
+            // combo:false towns link to the Dallas service pages, except for services listed in
+            // city.servicePages (Nov 30, 2026: the five newer towns have their own pages).
+            const combo = city.combo !== false || (city.servicePages || []).includes(s.slug);
             const href = combo ? serviceCityPath(s.slug, city.slug) : servicePath(s.slug);
             const cta =
               s.slug === 'roof-repair' ? `Roof repair in ${city.name}` :

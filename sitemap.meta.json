@@ -319,6 +319,56 @@
       }
     ]
   },
+  "/roof-replacement-alpharetta/": {
+    "priority": "0.9",
+    "changefreq": "weekly",
+    "images": [
+      {
+        "loc": "https://iroofercontractors.com/assets/service-replacement.webp",
+        "title": "Roof Replacement in Alpharetta, GA by iRoofer Contractors"
+      }
+    ]
+  },
+  "/roof-replacement-canton/": {
+    "priority": "0.9",
+    "changefreq": "weekly",
+    "images": [
+      {
+        "loc": "https://iroofercontractors.com/assets/service-replacement.webp",
+        "title": "Roof Replacement in Canton, GA by iRoofer Contractors"
+      }
+    ]
+  },
+  "/roof-replacement-lithia-springs/": {
+    "priority": "0.9",
+    "changefreq": "weekly",
+    "images": [
+      {
+        "loc": "https://iroofercontractors.com/assets/service-replacement.webp",
+        "title": "Roof Replacement in Lithia Springs, GA by iRoofer Contractors"
+      }
+    ]
+  },
+  "/roof-replacement-mableton/": {
+    "priority": "0.9",
+    "changefreq": "weekly",
+    "images": [
+      {
+        "loc": "https://iroofercontractors.com/assets/service-replacement.webp",
+        "title": "Roof Replacement in Mableton, GA by iRoofer Contractors"
+      }
+    ]
+  },
+  "/roof-replacement-roswell/": {
+    "priority": "0.9",
+    "changefreq": "weekly",
+    "images": [
+      {
+        "loc": "https://iroofercontractors.com/assets/service-replacement.webp",
+        "title": "Roof Replacement in Roswell, GA by iRoofer Contractors"
+      }
+    ]
+  },
   "/new-construction-douglasville/": {
     "priority": "0.9",
     "changefreq": "weekly",
@@ -456,6 +506,56 @@
       {
         "loc": "https://iroofercontractors.com/assets/storm-damage.webp",
         "title": "Storm Damage Roof Repair in Austell, GA by iRoofer Contractors"
+      }
+    ]
+  },
+  "/storm-damage-roof-repair-alpharetta/": {
+    "priority": "0.9",
+    "changefreq": "weekly",
+    "images": [
+      {
+        "loc": "https://iroofercontractors.com/assets/storm-damage.webp",
+        "title": "Storm Damage Roof Repair in Alpharetta, GA by iRoofer Contractors"
+      }
+    ]
+  },
+  "/storm-damage-roof-repair-canton/": {
+    "priority": "0.9",
+    "changefreq": "weekly",
+    "images": [
+      {
+        "loc": "https://iroofercontractors.com/assets/storm-damage.webp",
+        "title": "Storm Damage Roof Repair in Canton, GA by iRoofer Contractors"
+      }
+    ]
+  },
+  "/storm-damage-roof-repair-lithia-springs/": {
+    "priority": "0.9",
+    "changefreq": "weekly",
+    "images": [
+      {
+        "loc": "https://iroofercontractors.com/assets/storm-damage.webp",
+        "title": "Storm Damage Roof Repair in Lithia Springs, GA by iRoofer Contractors"
+      }
+    ]
+  },
+  "/storm-damage-roof-repair-mableton/": {
+    "priority": "0.9",
+    "changefreq": "weekly",
+    "images": [
+      {
+        "loc": "https://iroofercontractors.com/assets/storm-damage.webp",
+        "title": "Storm Damage Roof Repair in Mableton, GA by iRoofer Contractors"
+      }
+    ]
+  },
+  "/storm-damage-roof-repair-roswell/": {
+    "priority": "0.9",
+    "changefreq": "weekly",
+    "images": [
+      {
+        "loc": "https://iroofercontractors.com/assets/storm-damage.webp",
+        "title": "Storm Damage Roof Repair in Roswell, GA by iRoofer Contractors"
       }
     ]
   },
