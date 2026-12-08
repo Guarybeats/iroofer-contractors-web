@@ -22,7 +22,7 @@
 //   all: permit triggers (City of Mableton, Douglas County, City of Canton / Cherokee County);
 //        low-slope (<2:12) systems offered; synthetic underlayment standard (Canton replacement);
 //        'we don't do tree work' (Lithia Springs repair FAQ); 'family-owned since 2019';
-//        IRC R908.3.1.1 bars re-cover over 2+ layers (copy says 3, matching live localCopy).
+//        IRC R908.3.1.1 bars re-cover over 2+ layers (copy now says 2, matching localCopy).
 
 export const newTownCopy = {
   "roof-repair": {
@@ -329,7 +329,7 @@ export const newTownCopy = {
             {
               "items": [
                 "Plank decking. Many mid-century homes have board sheathing instead of plywood. The boards can be sound, but gaps between them, or boards that have split, may not meet the shingle maker's nailing requirements. If so, we recommend new sheathing over or in place of the boards, and you see photos before we do it.",
-                "Layers. Older roofs were often re-covered instead of torn off. We tear off to the deck on every replacement. Under the residential code, a roof that already has three layers has to come off anyway.",
+                "Layers. Older roofs were often re-covered instead of torn off. We tear off to the deck on every replacement. Under the residential code, a roof that already has two layers has to come off anyway.",
                 "Low-slope sections. Porches, carports and additions on ranches sometimes have very little pitch. Shingles need at least a 2:12 slope, and slopes up to 4:12 call for extra underlayment. Below 2:12, shingles are the wrong material, and we'll say so and quote what the section needs."
               ]
             }
@@ -384,7 +384,7 @@ export const newTownCopy = {
           "blocks": [
             {
               "items": [
-                "More than one layer. Re-covering instead of tearing off was common. We take every replacement down to the deck, and under the residential code, a roof that already has three layers has to come off anyway.",
+                "More than one layer. Re-covering instead of tearing off was common. We take every replacement down to the deck, and under the residential code, a roof that already has two layers has to come off anyway.",
                 "Tired decking. Decades of small leaks soften the sheathing around valleys, chimneys and the eaves. We photograph the bare deck and show you any wood that needs replacing before we replace it.",
                 "Old ventilation. Gable vents and a few box vents with little soffit intake. We balance intake and exhaust as part of the job."
               ]
@@ -451,7 +451,7 @@ export const newTownCopy = {
         },
         {
           "h": "Second and third roofs on late-1980s houses",
-          "p": "Census estimates for 2020 to 2024 put Roswell's median home at 1989 construction. Many of those houses are on their second roof, and some are due for a third. That makes layer count the first thing we check. If a roof was re-covered once without a tear-off, there's more weight and more material to remove, and we quote that honestly. We take every replacement down to the deck regardless, because decking you can't see can't be inspected. Under the residential code, a roof that already has three layers must come off to the deck anyway."
+          "p": "Census estimates for 2020 to 2024 put Roswell's median home at 1989 construction. Many of those houses are on their second roof, and some are due for a third. That makes layer count the first thing we check. If a roof was re-covered once without a tear-off, there's more weight and more material to remove, and we quote that honestly. We take every replacement down to the deck regardless, because decking you can't see can't be inspected. Under the residential code, a roof that already has two layers must come off to the deck anyway."
         },
         {
           "h": "Planning around review and HOA rules",
