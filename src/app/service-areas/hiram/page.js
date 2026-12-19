@@ -50,6 +50,7 @@ const sections = [
           'Repair: the problem is local (one boot, one valley, one stretch of flashing, a few wind-damaged tabs) and the rest of the roof is sound.',
           'Replace: wear shows on several slopes, the same roof keeps leaking in different places, or the decking underneath has gone soft.',
           'Either way, you get dated photos and a written scope, and the decision is yours.',
+          'Planning a roof replacement in Hiram? See how a full tear-off and new roof goes on our [roof replacement in Hiram](/roof-replacement-hiram/) page.',
         ],
       },
     ],

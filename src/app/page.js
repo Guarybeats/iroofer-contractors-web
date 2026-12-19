@@ -13,7 +13,7 @@ import { GBP_URL } from '@/components/LocalSeo';
 import { seo } from '@/lib/seo';
 
 export const metadata = seo({
-  title: 'Roofing Contractor in Dallas, GA | iRoofer Contractors',
+  title: 'Roof Repair & Replacement in Dallas, GA | iRoofer',
   description: 'Family-owned Dallas, GA roofer since 2019: repair, replacement, storm damage & drone inspections in Paulding County & west metro Atlanta. Call (470) 236-1410.',
   path: '/',
 });
@@ -93,7 +93,7 @@ export default function HomePage() {
         <div className="wrap">
           <div className="hero-copy">
             <span className="eyebrow">Dallas, GA · Paulding County · West Metro Atlanta</span>
-            <h1>Roofing Contractor in Dallas, GA <span className="stroke">— repair, replacement &amp; storm damage.</span></h1>
+            <h1>Dallas GA Roof Repair, Replacement &amp; Storm Damage <span className="stroke">— done local.</span></h1>
             <p className="hero-tagline">Strong Roofs. Smarter Homes.</p>
             <p className="lead">iRoofer Contractors is a family-owned roofing contractor in Dallas, GA since 2019. Our crew checks your roof (by drone when it’s steep), puts the plan in writing, and stands behind the work: leak repair, a new roof, or help after hail or wind across Paulding County and west metro Atlanta.</p>
             <div className="hero-cta">
@@ -168,7 +168,7 @@ export default function HomePage() {
             <div className="svc-intro rv">
               <span className="eyebrow dark">What we do</span>
               <h2>Every job on your roof, one local crew.</h2>
-              <p>From one leak to a whole new roof after hail, the same local team does it. We install Owens Corning shingles as an Owens Corning Contractor Rewards member. Tap a service to see what you get.</p>
+              <p>From one leak to a whole new roof after hail, the same local Dallas, GA team does it. For an old or worn-out roof, see <Link href="/roof-replacement-dallas-ga/" style={{ color: 'var(--orange)', fontWeight: 700 }}>roof replacement in Dallas, GA</Link>. We install Owens Corning shingles as an Owens Corning Contractor Rewards member. Tap a service to see what you get.</p>
               <a className="btn btn-ink" href="/contact/">Start a project <span className="arr">→</span></a>
             </div>
 

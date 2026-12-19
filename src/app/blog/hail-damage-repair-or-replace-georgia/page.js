@@ -91,7 +91,7 @@ export default function BlogPostPage() {
               <li><strong>What does your policy say?</strong> Coverage is decided by your policy and adjuster, not by the roofer. We document the damage so the decision is based on photos, not guesses.</li>
             </ol>
             <p>
-              We put the reason in writing either way. For the general version of this question, see <Link href="/blog/when-to-replace-vs-repair-a-roof/" style={{ color: 'var(--orange)', fontWeight: 700 }}>when to repair vs. replace a roof</Link>.
+              We put the reason in writing either way. For the general version of this question, see <Link href="/blog/when-to-replace-vs-repair-a-roof/" style={{ color: 'var(--orange)', fontWeight: 700 }}>when to repair vs. replace a roof</Link>. If the answer is a new roof, see <Link href="/roof-replacement-dallas-ga/" style={{ color: 'var(--orange)', fontWeight: 700 }}>roof replacement in Dallas, GA</Link>.
             </p>
 
             <h2>Documentation and insurance</h2>
