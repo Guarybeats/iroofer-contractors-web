@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import QuoteForm from '@/components/QuoteForm';
+import EstimatorQuiz from '@/components/EstimatorQuiz';
 import { brand } from '@/lib/brand';
 import { seo } from '@/lib/seo';
 import { FaqSchema } from '@/components/LocalSeo';
@@ -73,8 +74,12 @@ export default function EstimatorPage() {
             <Link href="/emergency-roof-repair-dallas-ga/" style={{ fontWeight: 700, color: 'var(--orange)' }}>emergency roof repair</Link>.
             {' '}This form is for estimates, not for active water.
           </div>
-          <div style={{ maxWidth: 520, margin: '0 auto' }}>
-            <QuoteForm variant="contact" id="quote-estimator" source="Estimator Page" title="Request a Free Roof Estimate" />
+          <div className="estx-shell" style={{ maxWidth: 640, margin: '0 auto' }}>
+            {/* Plain form: shown when JavaScript is off or has not loaded yet. */}
+            <div className="estx-fallback" style={{ maxWidth: 520, margin: '0 auto' }}>
+              <QuoteForm variant="contact" id="quote-estimator" source="Estimator Page" title="Request a Free Roof Estimate" />
+            </div>
+            <EstimatorQuiz />
           </div>
         </div>
       </section>
