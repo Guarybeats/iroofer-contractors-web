@@ -12,7 +12,7 @@ import CopySection from '@/components/CopySection';
 
 export const metadata = seo({
   title: 'Storm Damage Roof Repair in Kennesaw, GA | iRoofer',
-  description: 'Storm damage roof repair in Kennesaw, GA: drone inspections, dated photos, tarping and adjuster meetings from a family-owned crew since 2019. (470) 236-1410.',
+  description: 'Storm damage roof repair in Kennesaw, GA: free inspections, dated photos, tarping and adjuster meetings from a family-owned crew since 2019. (470) 236-1410.',
   path: '/storm-damage-roof-repair-kennesaw',
 });
 

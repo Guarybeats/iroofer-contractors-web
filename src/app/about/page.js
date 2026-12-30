@@ -119,7 +119,7 @@ export default function AboutPage() {
               <span className="eyebrow dark">Who you’ll work with</span>
               <h2 style={{ fontSize: 'clamp(1.8rem,3.6vw,2.6rem)', fontWeight: 900 }}>The iRoofer crew</h2>
               <p style={{ color: '#52606b', marginTop: 12 }}>
-                We're based in Dallas, GA. Our crew does the estimates, the storm photos (by drone when it helps),
+                We're based in Dallas, GA. Our crew does the estimates, the storm photos,
                 and the schedule. When you call {brand.phone}, you reach the people who work on your roof,
                 not a far-away call center.
               </p>

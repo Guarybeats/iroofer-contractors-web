@@ -13,7 +13,7 @@
 // 2. Only verifiable facts. Permit rules below are sourced from the jurisdictions
 //    themselves (see cityFacts). No invented job counts, dates, addresses or projects.
 // 3. Keep claims about iRoofer's own work to things Cristian has confirmed: founded 2019,
-//    Owens Corning Contractor Rewards member, free inspections, emergency tarping, drone
+//    Owens Corning Contractor Rewards member, free inspections, emergency tarping
 //    documentation, daily nail sweep.
 //
 // SOURCES (checked 2026-08-31)
@@ -73,7 +73,7 @@ localCopy['roof-repair'] = {
           "Also common: worn valleys under pine needles, loose ridge caps, and soft decking found under a \"simple\" patch. We show you photos before we replace any wood.",
         ] },
       { h: "Inspection first, then the repair",
-        p: "Every repair starts with a free [roof inspection](/services/roof-inspection/). We check the attic when we can get in, walk the roof when it's safe, and use a drone on steep or fragile roofs. You get dated photos of what failed and a written scope before any work starts. The step-by-step version is in our repair process below." },
+        p: "Every repair starts with a free [roof inspection](/services/roof-inspection/). We check the attic when we can get in, walk the roof when it's safe, and check steep or fragile roofs from the eaves and the ground. You get dated photos of what failed and a written scope before any work starts. The step-by-step version is in our repair process below." },
       { h: "Why Dallas and Paulding roofs wear the way they do",
         p: "Around Dallas, a lot of homes sit under tall pines and hardwoods. Needles pile up in valleys and behind chimneys, hold moisture, and shade the roof so it stays damp after rain. Summer brings pop-up thunderstorms with gusty wind. Long humid stretches age rubber boots and sealant faster than people expect. Older houses near downtown Dallas and off Hwy 278 often have flashing that was face-nailed or caulked years ago. The newer subdivisions along Hwy 61 and Hwy 92 tend to show builder-grade pipe boots and thin ridge vents as they age. We look for the patterns we already know before we guess." },
       { h: "Paulding County details that change the repair",
@@ -90,7 +90,7 @@ localCopy['roof-repair'] = {
       { q: "Should I repair or replace my roof?", a: "Isolated leaks, a bad boot or loose flashing usually repair well. Wear on every slope or repeat leaks in different spots usually point to replacement. We'll show you photos and give you a straight answer." },
       { q: "Can you help if water is coming in now?", a: "Yes, call (470) 236-1410. Active leaks get priority and an emergency tarp when needed, then we schedule the permanent repair. See [emergency roof repair in Dallas, GA](/emergency-roof-repair-dallas-ga/)." },
       { q: "Ceiling stain but no drip. Is it still worth a look?", a: "If the stain grows after rain, yes. We trace it from the attic and the roof so you're not just painting over it." },
-      { q: "Is a roof inspection free?", a: "Yes, we inspect the roof, check the attic when we can get in, and use a drone when the roof is too steep to walk safely. You get dated photos and a plain-English finding: repair it, keep an eye on it, or plan a replacement. See [roof inspections](/services/roof-inspection/)." },
+      { q: "Is a roof inspection free?", a: "Yes, we inspect the roof, check the attic when we can get in, and walk the roof when it's safe to do so. You get dated photos and a plain-English finding: repair it, keep an eye on it, or plan a replacement. See [roof inspections](/services/roof-inspection/)." },
       { q: "What's in a roof repair estimate?", a: "A written scope: what failed, photos of it, what we'll replace, and the price. If there's a chance of soft decking under the area, the estimate says how that would be handled before we start. No pressure to sign the same day." },
       { q: "Will insurance pay for my roof repair?", a: "We can't promise that. Coverage depends on your policy and the adjuster's findings. What we do is document storm or hail damage with dated photos and a written scope, and meet your adjuster on site if you'd like. If the damage won't support a claim, we'll tell you and quote the repair directly." },
       { q: "Do you work outside Dallas?", a: "Yes, Dallas is home base, and we also cover Hiram, Powder Springs, Douglasville and nearby towns. Hiram homeowners can start at [roof repair in Hiram](/service-areas/hiram/#roof-repair)." },
@@ -117,7 +117,7 @@ localCopy['roof-repair'] = {
           {
             "title": "What you get",
             "items": [
-              "Dated photos of anything we find (drone photos when the pitch or height makes that the better view) and a plain-English written finding with one of three answers: repair it, keep an eye on it, or start planning a replacement. If nothing’s wrong, we tell you that."
+              "Dated photos of anything we find, and a plain-English written finding with one of three answers: repair it, keep an eye on it, or start planning a replacement. If nothing’s wrong, we tell you that."
             ]
           },
           {
@@ -186,7 +186,7 @@ localCopy['roof-repair'] = {
       },
       {
         "q": "Do you get on the roof, or just look from the ground?",
-        "a": "We get on the roof when it’s safe to walk, and check the attic when we can get in. On steep or fragile roofs we use the drone instead of walking it."
+        "a": "We get on the roof when it’s safe to walk, and check the attic when we can get in. On steep or fragile roofs we check from the eaves and the ground instead of walking it."
       },
       {
         "q": "What does roof repair cost in Hiram, GA?",
@@ -368,7 +368,7 @@ localCopy['roof-replacement'] = {
         p: "Common signs it's time:",
         blocks: [{ items: ["Leaks keep coming back in different spots", "Shingles are curling, cracking or shedding granules on several slopes", "The decking feels soft when you walk it", "Storm damage is spread across the roof, not in one corner"] }, "If it's one bad boot or one loose flashing, you probably need [roof repair in Dallas, GA](/roof-repair-dallas-ga/) instead. We'll tell you which."] },
       { h: "How a Dallas replacement goes",
-        p: "Inspection, measuring (often by drone) and written proposal → material choice → tear-off to the deck → replace soft or damaged decking (we show you first) → leak barrier at the edges and valleys and underlayment over the whole roof → new flashing, drip edge and vents → shingles and ridge → magnet sweep for nails and haul-off → walkthrough with you, and we register the manufacturer warranty in your name. Timing depends on roof size, pitch, decking and weather. We give you the schedule in writing before we start. We install Owens Corning shingles as an Owens Corning Contractor Rewards member. Paulding permitting applies when sheathing or framing is replaced; we file through the county Building & Permitting Division and hand you the inspection sign-off." },
+        p: "Inspection, measuring and written proposal → material choice → tear-off to the deck → replace soft or damaged decking (we show you first) → leak barrier at the edges and valleys and underlayment over the whole roof → new flashing, drip edge and vents → shingles and ridge → magnet sweep for nails and haul-off → walkthrough with you, and we register the manufacturer warranty in your name. Timing depends on roof size, pitch, decking and weather. We give you the schedule in writing before we start. We install Owens Corning shingles as an Owens Corning Contractor Rewards member. Paulding permitting applies when sheathing or framing is replaced; we file through the county Building & Permitting Division and hand you the inspection sign-off." },
       { h: "Built for Paulding County weather",
         p: "Dallas roofs take long humid summers, pop-up thunderstorms with gusty wind, and the occasional hail cell. A lot of homes also sit under pines and oaks that drop debris into valleys. So we spend our time on the parts that fail first here: valleys, flashing at walls and chimneys, and attic ventilation that lets heat and moisture out. New shingles over a hot, damp attic just age faster." },
       { h: "Subdivisions along Hwy 92, 61 and 278",
@@ -403,7 +403,7 @@ localCopy['roof-replacement'] = {
       { q: "Everyone on my street is replacing their roof at once. Should I be suspicious of that?", a: "Not necessarily — phased-built neighborhoods age together. Be suspicious of out-of-town crews who appear after a storm, take a deposit and are unreachable when the warranty matters." },
       { q: "How do I choose a color?", a: "Against your brick and trim, in daylight, with full-size samples on the roof — not from a brochure indoors. We bring them out. It is worth taking twenty minutes over." },
       { q: "Do I need a permit for a replacement in Hiram?", a: "Only if structural work is involved. Paulding County requires a permit for sheathing, rafter or truss work — which replacements sometimes uncover. We file it and hand you the inspection sign-off." },
-      { q: "What does a roof replacement cost in Hiram, GA?", a: "Squares, pitch, access, layer count and decking condition all move it. We measure the roof — often by drone — and put a written figure in your hand. We do not quote roofs over the phone." },
+      { q: "What does a roof replacement cost in Hiram, GA?", a: "Squares, pitch, access, layer count and decking condition all move it. We measure the roof and put a written figure in your hand. We do not quote roofs over the phone." },
     ],
   },
   'douglasville': {
@@ -419,7 +419,7 @@ localCopy['roof-replacement'] = {
       { q: "Will you install to whatever my insurance pays?", a: "No, we install to code and to manufacturer specification, because that is what keeps the warranty valid. If there is a genuine gap we will show you exactly what it is before you commit." },
       { q: "Do you tear off or go over?", a: "Always tear off. Code mandates it once a roof has two layers; we do it at one, because the deck underneath is the part you are actually buying and nobody can inspect it through an overlay." },
       { q: "Who issues the permit in Douglasville?", a: "Douglas County runs its own building permit department with separate inspection scheduling. We file when structural work is in scope and hand you the sign-off." },
-      { q: "What does a roof replacement cost in Douglasville, GA?", a: "Free inspection and a written measured quote — usually with drone imagery so you can see what we are pricing. Layer count and decking condition are the two biggest swing factors." },
+      { q: "What does a roof replacement cost in Douglasville, GA?", a: "Free inspection and a written measured quote , with photos so you can see what we are pricing. Layer count and decking condition are the two biggest swing factors." },
     ],
   },
   'powder-springs': {
@@ -533,7 +533,7 @@ localCopy['roof-replacement'] = {
       { q: "Will the price change once you start?", a: "Only if the scope genuinely changes, and only with your approval after you have seen photographs. Decking replacement is quoted at a disclosed per-sheet rate up front so even that is not a surprise." },
       { q: "How does Kennesaw permitting work?", a: "The City of Kennesaw permits its own jurisdiction and applications are online only. In the historic district a Certificate of Appropriateness must be approved before you can even apply for the permit." },
       { q: "Who actually shows up on the day?", a: "Our crew, with a crew chief on site. iRoofer has been family-owned since 2019; we are not brokering your job out to whoever bid lowest that week." },
-      { q: "What does a roof replacement cost in Kennesaw, GA?", a: "Squares, pitch, access, layer count and decking. We measure — frequently by drone — and give you a written quote you can compare like for like against anyone else's." },
+      { q: "What does a roof replacement cost in Kennesaw, GA?", a: "Squares, pitch, access, layer count and decking. We measure the roof and give you a written quote you can compare like for like against anyone else's." },
     ],
   },
   'acworth': {
@@ -580,7 +580,7 @@ localCopy['storm-damage-roof-repair'] = {
       { h: "Our storm damage process in Dallas, GA",
         p: "Inspect → photos → tarp if needed → written scope → repair vs replace → complete + cleanup. Interior stains and attic moisture get noted too. Isolated missing shingles or flashing failures often repair cleanly; widespread bruising or an older roof near end of life may point to replacement. For urgent leaks, ask about emergency tarping in Dallas." },
       { h: "Hail damage roof repair in Dallas, GA",
-        p: "Hail can bruise shingles without blowing them off — damage you often can't see from the driveway. Soft spots, cracked tabs, and granule loss after a hail event are what we look for on a Dallas roof inspection. What we do: on-roof look (drone when it helps) with dated photos; written notes on impact vs wear; tarp if the roof is open to weather; repair when a repair is enough; replacement talk when bruising is widespread; help documenting damage for your insurance claim via [roof insurance claims help](/services/roof-insurance-claims/) when it applies." },
+        p: "Hail can bruise shingles without blowing them off — damage you often can't see from the driveway. Soft spots, cracked tabs, and granule loss after a hail event are what we look for on a Dallas roof inspection. What we do: on-roof look when it's safe with dated photos; written notes on impact vs wear; tarp if the roof is open to weather; repair when a repair is enough; replacement talk when bruising is widespread; help documenting damage for your insurance claim via [roof insurance claims help](/services/roof-insurance-claims/) when it applies." },
       { h: "Why Paulding storm cells hit Dallas hard",
         p: "Paulding sits where west Georgia storm cells organize before they reach Atlanta — straight-line wind that strips slopes and lifts ridge caps, hail that bruises mats without breaking them, and tree-limb strikes on wooded lots. We photograph with dates, check soft metals (vents, gutter aprons) for impact dents, and meet your adjuster on the roof when a claim applies. If the damage does not support a claim, we say so and quote the repair directly." },
       { h: "Call now for storm response in Dallas",
@@ -682,7 +682,7 @@ localCopy['storm-damage-roof-repair'] = {
       { h: "The door-knocker filter",
         p: "The City of Powder Springs requires any contractor pulling a permit here to hold a state license, a local business license and a code compliance bond. That is a genuinely useful filter and it costs you nothing to apply it at your front door. Ask for all three before anyone climbs on your roof, and be wary of anyone asking you to sign a document authorising them to deal with your insurer before you have seen a written scope. A legitimate contractor inspects, documents, and gives you a quote you can take to anyone." },
       { h: "Documenting hail on a low-slope roof",
-        p: "Many Powder Springs homes are single-slope ranches, and hail behaves differently on a shallow pitch — impacts land closer to perpendicular, so bruising is often more pronounced than on a steep elevation catching the same storm at a glancing angle. We mark test squares, photograph soft-metal denting on gutters, vents and flashing as corroborating evidence, and drone the property so the whole roof is on record. Then we can meet your adjuster on the roof and agree scope there rather than by correspondence." },
+        p: "Many Powder Springs homes are single-slope ranches, and hail behaves differently on a shallow pitch — impacts land closer to perpendicular, so bruising is often more pronounced than on a steep elevation catching the same storm at a glancing angle. We mark test squares, photograph soft-metal denting on gutters, vents and flashing as corroborating evidence, and photograph every slope so the whole roof is on record. Then we can meet your adjuster on the roof and agree scope there rather than by correspondence." },
     ],
     faq: [
       { q: "Someone knocked on my door after the hail. Should I sign anything?", a: "Not before you have a written scope you understand. Be especially careful with documents authorising a contractor to negotiate with your insurer on your behalf. Get the quote, keep the choice." },
@@ -705,11 +705,11 @@ localCopy['storm-damage-roof-repair'] = {
       { q: "Who permits storm repairs at my Marietta address?", a: "Depends on tax district: (4) MARIETTA means the City of Marietta, (9) UNINCORPORATED means Cobb County. We confirm before scoping, because it changes both process and timeline." },
       { q: "Why do older homes need a longer inspection?", a: "More valleys, dormers, chimneys and sidewall transitions — each one an individual failure point. We assess them separately rather than treating the roof as one surface, and we check the attic too." },
       { q: "Do you tarp in Marietta?", a: "As fast as we safely can when a roof is open to weather. Prompt mitigation also protects your claim, since insurers can reduce settlement for damage that worsened afterwards." },
-      { q: "Will you meet my adjuster?", a: "Yes, on site with full photographic documentation, including drone imagery on steep or fragile older roofs where walking every slope is not sensible." },
+      { q: "Will you meet my adjuster?", a: "Yes, on site with full photographic documentation." },
     ],
   },
   'kennesaw': {
-    intro: "Storm damage roof repair in Kennesaw usually starts one of two ways: a roof that’s plainly open after a cell blows through, or a leak that starts three rains later from shingles the wind lifted and quietly laid back down. We handle both for Kennesaw homes. iRoofer Contractors is family-owned in Dallas, GA since 2019. If water is coming in, we tarp first. Then we inspect every slope (by drone when the roof is steep), photograph the damage with dates for your claim, and make the permanent repair once the roof is dry. Call (470) 236-1410 or [book a free roof inspection](/contact/).",
+    intro: "Storm damage roof repair in Kennesaw usually starts one of two ways: a roof that’s plainly open after a cell blows through, or a leak that starts three rains later from shingles the wind lifted and quietly laid back down. We handle both for Kennesaw homes. iRoofer Contractors is family-owned in Dallas, GA since 2019. If water is coming in, we tarp first. Then we inspect every slope we can safely reach, photograph the damage with dates for your claim, and make the permanent repair once the roof is dry. Call (470) 236-1410 or [book a free roof inspection](/contact/).",
     sections: [
       {
         "h": "Emergency roof repair in Kennesaw: the first hour",
@@ -750,8 +750,8 @@ localCopy['storm-damage-roof-repair'] = {
         ]
       },
       {
-        "h": "Drone inspections and photo documentation",
-        "p": "A lot of Kennesaw homes are steep two-stories with dormers and long valleys, and a storm-soaked roof is not the place for anyone to be guessing their footing. When walking the roof isn’t the safe or useful option, we fly a drone over every slope. When it is, we walk it and get close. Either way, what you get back is the same:",
+        "h": "Photo documentation",
+        "p": "A lot of Kennesaw homes are steep two-stories with dormers and long valleys, and a storm-soaked roof is not the place for anyone to be guessing their footing. We wait until walking the roof is safe, then walk it and get close. Until then we check from the attic, the eaves and the ground. Either way, what you get back is the same:",
         "blocks": [
           {
             "items": [
@@ -815,8 +815,8 @@ localCopy['storm-damage-roof-repair'] = {
         "a": "Yes, on site. Agreeing scope on the roof with photographs beats correspondence that drags on while the house keeps taking water."
       },
       {
-        "q": "Do you use drones for storm inspections in Kennesaw?",
-        "a": "Yes, when the roof is steep, wet or fragile, or when a drone simply gets the better view. You still get dated photos of every slope and a written finding."
+        "q": "Can you inspect a steep Kennesaw roof right after a storm?",
+        "a": "Yes. If the roof is wet or too steep to walk safely, we start from the attic, the eaves and the ground, then go up when it's safe. You get dated photos and a written finding."
       },
       {
         "q": "Can you guarantee my insurance claim gets approved?",
@@ -844,7 +844,7 @@ localCopy['storm-damage-roof-repair'] = {
     intro: "In Austell a storm rarely does one kind of damage. Wind opens the roof, the rain that follows finds the opening, and in a part of Cobb with real flood history the water keeps going after it gets inside.",
     sections: [
       { h: "Sequence matters: seal it, then document it",
-        p: "Our first move on an Austell storm call is to stop the intrusion — emergency tarping wherever the deck is exposed — and only then to work through documentation. That order matters here more than most places because the interior damage escalates fast and because insurers can reduce a settlement for loss that worsened through failure to mitigate. Once it is sealed we photograph the roof by elevation, drone the property, and record the soft-metal denting on gutters, vents and flashing that corroborates the event date." },
+        p: "Our first move on an Austell storm call is to stop the intrusion — emergency tarping wherever the deck is exposed — and only then to work through documentation. That order matters here more than most places because the interior damage escalates fast and because insurers can reduce a settlement for loss that worsened through failure to mitigate. Once it is sealed we photograph the roof by elevation and record the soft-metal denting on gutters, vents and flashing that corroborates the event date." },
       { h: "Flood, wind and two different policies",
         p: "It is worth being clear which policy covers what, because homeowners here are often dealing with both. Wind and hail damage to the roof is a homeowners claim. Rising water is not — that falls under flood insurance, and Cobb County has significant history there: the September 2009 event affected more than 1,600 homes countywide. Cobb participates in FEMA's Community Rating System at class 7, which earns residents a 15% discount on NFIP premiums. We handle the roof side and document it properly; we will not pretend to be your flood adjuster." },
     ],

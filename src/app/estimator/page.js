@@ -103,7 +103,7 @@ export default function EstimatorPage() {
               <ol style={{ color: '#52606b', lineHeight: 1.85, marginTop: 12 }}>
                 <li>You share address + what&apos;s going on (form, text, or call)</li>
                 <li>We inspect and photograph</li>
-                <li>We measure (drone when useful)</li>
+                <li>We measure the roof</li>
                 <li>You get a <strong>written</strong> proposal — tear-off, decking assumptions, materials, flashings</li>
                 <li>You decide — no same-day hard sell</li>
               </ol>

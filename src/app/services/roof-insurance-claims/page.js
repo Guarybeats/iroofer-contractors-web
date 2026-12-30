@@ -43,7 +43,7 @@ const faqs = [
 ];
 
 const steps = [
-  ['1. Free inspection', 'We walk the roof, and fly a drone when it helps. We take dated photos of hail hits, wind creases, and damage to vents, gutters, and siding.'],
+  ['1. Free inspection', 'We walk the roof when it’s safe. We take dated photos of hail hits, wind creases, and damage to vents, gutters, and siding.'],
   ['2. You file, we back you up', 'You call your insurance company. We give you the storm date and the damage details, so your claim starts strong.'],
   ['3. We can meet your adjuster', 'We can get on the roof with them and show the damage we documented.'],
   ['4. We explain the scope', 'If you share the adjuster’s estimate, we explain how it compares with the damage we documented. Your insurer decides coverage; we don’t negotiate claims.'],

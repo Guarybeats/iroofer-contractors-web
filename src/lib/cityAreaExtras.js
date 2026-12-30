@@ -139,7 +139,7 @@ export const cityAreaExtras = {
       'roof-replacement': 'One-day replacements on most homes, dried in before dark.',
       'new-construction': 'New roofs built through the city\u2019s online permit process.',
       'gutter-repair-replacement': 'Gutters resized for the roof, with downspouts moved away from the slab.',
-      'storm-damage-roof-repair': 'Tarps, drone photos and a written scope after storms.',
+      'storm-damage-roof-repair': 'Tarps, dated photos and a written scope after storms.',
       siding: 'Siding repairs where roofs meet walls, a common leak point on production homes.',
       'exterior-painting': 'Painting and staining after we fix soft trim.',
     },

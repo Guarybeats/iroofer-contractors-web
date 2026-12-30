@@ -18,13 +18,13 @@ export const jobPhotos = {
   // Alpharetta, finished roof, photographed Aug 1, 2026
   alpharettaFront: { src: `${J}roof-replacement-alpharetta-ga-1.webp`, w: 1600, h: 900, city: 'Alpharetta, GA', alt: 'Finished architectural-style shingle roof on a stucco home after a roof replacement in Alpharetta, GA', caption: 'Finished roof, front of the home' },
   alpharettaSide: { src: `${J}roof-replacement-alpharetta-ga-2.webp`, w: 1600, h: 1157, city: 'Alpharetta, GA', alt: 'New gray architectural-style shingles, ridge caps and white gutters on a replaced roof in Alpharetta, GA', caption: 'New shingles, ridges and white gutters' },
-  alpharettaRidge: { src: `${J}roof-replacement-alpharetta-ga-3.webp`, w: 1280, h: 720, city: 'Alpharetta, GA', alt: 'Drone close-up of new ridge and hip caps on a roof replacement in Alpharetta, GA', caption: 'New ridge and hip caps (drone)' },
-  alpharettaDroneTop: { src: `${J}roof-inspection-drone-alpharetta-ga-1.webp`, w: 1600, h: 900, city: 'Alpharetta, GA', alt: 'Top-down drone photo of a finished shingle roof taken during a roof inspection in Alpharetta, GA', caption: 'Top-down drone photo of the roof' },
-  alpharettaDronePlanes: { src: `${J}roof-inspection-drone-alpharetta-ga-2.webp`, w: 1400, h: 788, city: 'Alpharetta, GA', alt: 'Drone photo of roof planes, vent pipes and ridge used for a roof inspection in Alpharetta, GA', caption: 'Drone view of roof planes and vents' },
+  alpharettaRidge: { src: `${J}roof-replacement-alpharetta-ga-3.webp`, w: 1280, h: 720, city: 'Alpharetta, GA', alt: 'Close-up of new ridge and hip caps on a roof replacement in Alpharetta, GA', caption: 'New ridge and hip caps' },
+  alpharettaDroneTop: { src: `${J}roof-inspection-drone-alpharetta-ga-1.webp`, w: 1600, h: 900, city: 'Alpharetta, GA', alt: 'Top-down photo of a finished shingle roof taken during a roof inspection in Alpharetta, GA', caption: 'Top-down photo of the roof' },
+  alpharettaDronePlanes: { src: `${J}roof-inspection-drone-alpharetta-ga-2.webp`, w: 1400, h: 788, city: 'Alpharetta, GA', alt: 'Photo of roof planes, vent pipes and ridge used for a roof inspection in Alpharetta, GA', caption: 'View of roof planes and vents' },
   alpharettaFascia: { src: `${J}fascia-trim-alpharetta-ga-1.webp`, w: 1600, h: 900, city: 'Alpharetta, GA', alt: 'White fascia and roof-edge trim along new shingles in Alpharetta, GA', caption: 'White fascia and roof-edge trim' },
 
   // Powder Springs: before Oct 14, 2024 / after Aug 1, 2026
-  powderSpringsBefore: { src: `${J}roof-replacement-powder-springs-ga-before.webp`, w: 1600, h: 611, city: 'Powder Springs, GA', alt: 'Before: weathered, streaked shingles on a brick home in Powder Springs, GA, drone photo from Oct 14, 2024', caption: 'Oct 14, 2024, weathered and streaked shingles', label: 'Before' },
+  powderSpringsBefore: { src: `${J}roof-replacement-powder-springs-ga-before.webp`, w: 1600, h: 611, city: 'Powder Springs, GA', alt: 'Before: weathered, streaked shingles on a brick home in Powder Springs, GA, photo from Oct 14, 2024', caption: 'Oct 14, 2024, weathered and streaked shingles', label: 'Before' },
   powderSpringsAfter: { src: `${J}roof-replacement-powder-springs-ga-after.webp`, w: 1600, h: 900, city: 'Powder Springs, GA', alt: 'After: replaced roof and white gutters on the same brick home in Powder Springs, GA, Aug 1, 2026', caption: 'Aug 1, 2026, replaced roof and white gutters', label: 'After' },
   powderSpringsPipeBoot: { src: `${J}pipe-boot-old-roof-powder-springs-ga.webp`, w: 1280, h: 720, city: 'Powder Springs, GA', alt: 'Pipe boot flashing on an older shingle roof checked for leaks in Powder Springs, GA', caption: 'Pipe boot flashing on the old roof' },
 
@@ -58,7 +58,7 @@ export const jobPhotoSets = {
   leak: { title: 'Common leak sources from real jobs', photos: [P.mabletonPipeBoot, P.powderSpringsPipeBoot, P.mabletonTornField] },
   storm: { title: 'Storm damage photos from real jobs', photos: [P.mabletonTornHip, P.mabletonTornField, P.dallasPitchGauge] },
   'storm-dallas': { title: 'Storm inspection photos from real jobs', photos: [P.dallasPitchGauge, P.dallasRoof, P.mabletonTornHip] },
-  inspection: { title: 'Drone and on-roof inspection photos', photos: [P.alpharettaDroneTop, P.alpharettaDronePlanes, P.dallasPitchGauge] },
+  inspection: { title: 'Roof inspection photos', photos: [P.alpharettaDroneTop, P.alpharettaDronePlanes, P.dallasPitchGauge] },
   gutter: { title: 'Gutter and roof-edge photos from real jobs', photos: [P.mabletonGutter, P.alpharettaFascia] },
   'gutter-powder-springs': { title: 'Gutter photos from real jobs', photos: [P.powderSpringsAfter, P.mabletonGutter] },
   siding: { title: 'Shake siding photos from a real job', photos: [P.smyrnaShake1, P.smyrnaShake2] },

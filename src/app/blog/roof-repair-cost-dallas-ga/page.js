@@ -86,7 +86,7 @@ export default function BlogPostPage() {
             <h3>2. Access</h3>
             <p>
               Tight lots, tall two-story eaves, landscaping, or a detached garage behind a fence all take more setup
-              to reach safely. On roofs that aren’t safe to walk, we inspect by drone first so we know what we’re
+              to reach safely. On roofs that aren’t safe to walk, we inspect from the attic, the eaves and the ground first so we know what we’re
               walking into.
             </p>
             <h3>3. Materials</h3>
