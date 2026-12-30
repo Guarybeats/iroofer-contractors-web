@@ -140,7 +140,7 @@ export default function ContactPage() {
               </p>
               <p style={{ color: '#52606b', marginTop: 12, lineHeight: 1.75 }}>
                 A drip in Dallas, a storm in Hiram, or a new roof in Powder Springs: the same local crew shows up.
-                Our crew does the estimates, the storm photos (by drone when it helps), and the schedule.
+                Our crew does the estimates, the storm photos, and the schedule.
               </p>
             </div>
             <div className="rv">

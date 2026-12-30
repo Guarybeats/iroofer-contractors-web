@@ -197,7 +197,7 @@ export default function BlogStormChecklist() {
             ))}
           </ul>
           <p style={{ color: MUTED, marginTop: 10, lineHeight: 1.7 }}>
-            A roofer can see what you can’t from the ground: bruised shingles, cracked mats and lifted tabs. We inspect on the roof or by drone when it’s steep, photograph each slope with dates, and tell you whether it looks like a claim, a repair, or nothing. See our{' '}
+            A roofer can see what you can’t from the ground: bruised shingles, cracked mats and lifted tabs. We inspect on the roof when it’s safe to walk, photograph each slope with dates, and tell you whether it looks like a claim, a repair, or nothing. See our{' '}
             <Link href="/storm-damage-roof-repair-dallas-ga/" style={A}>storm damage roof repair</Link> and{' '}
             <Link href="/services/roof-inspection/" style={A}>roof inspection</Link> pages.
           </p>

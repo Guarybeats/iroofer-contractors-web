@@ -19,7 +19,7 @@ export const serviceHubContent = {
       'One local crew. A clear plan. A written price before we start.',
     steps: [
       { n: '01', title: 'Call & triage', body: 'Tell us what you’re seeing: a stain, missing shingles, a drip. If water is coming in now, we put you ahead of routine work and tarp as soon as it’s safe.' },
-      { n: '02', title: 'Free inspection & photos', body: 'We check the attic for stains if we can, then walk the roof, or fly a drone when it’s too steep. You get dated photos of the problem, plus worn spots that could fail next. See [roof inspections](/services/roof-inspection/).' },
+      { n: '02', title: 'Free inspection & photos', body: 'We check the attic for stains if we can, then walk the roof, or check from the eaves when it’s too steep. You get dated photos of the problem, plus worn spots that could fail next. See [roof inspections](/services/roof-inspection/).' },
       { n: '03', title: 'Written scope & price', body: 'You get a written plan and price for the repair. If a new roof is the better deal over time, we show you both prices side by side and let you decide.' },
       { n: '04', title: 'Repair & seal', body: 'We reset flashing, swap pipe boots, and blend in new shingles. We only use sealant where it belongs. We don’t use it to hide a bigger problem.' },
       { n: '05', title: 'Cleanup & check', body: 'We sweep for nails with a magnet and haul off the mess. When it helps, we run a hose to test the fix, and you get photos of the finished repair.' },
@@ -57,7 +57,7 @@ export const serviceHubContent = {
     processIntro:
       'We look at the roof and give you a written price. We help you pick shingles. Then we strip the old roof, fix bad wood, and lay the new layers, metal, shingles, and vents. We clean up with a magnet and walk the job with you. You get a real schedule in writing before we start. Roof size, steepness, wood repairs, and weather all change it.',
     steps: [
-      { n: '01', title: 'Measure & specify', body: 'We measure by drone or on the roof. We show you shingle choices and check your attic vents. You get an itemized price, plus what bad wood would cost if we find it.' },
+      { n: '01', title: 'Measure & specify', body: 'We measure the roof. We show you shingle choices and check your attic vents. You get an itemized price, plus what bad wood would cost if we find it.' },
       { n: '02', title: 'Tear-off & deck', body: 'The old layers come off. Soft wood gets replaced, not covered. We add a leak barrier at the edges and valleys, then a water-proof layer over the whole roof.' },
       { n: '03', title: 'Install & vent', body: 'We lay the shingles the way the maker says to. We add the edge and peak pieces, drip edge, and a peak vent sized for your attic.' },
       { n: '04', title: 'Cleanup & warranty', body: 'We sweep for nails and haul off the dumpster. We walk the job with you and share photos. We sign you up for the shingle maker’s warranty when that product allows it.' },

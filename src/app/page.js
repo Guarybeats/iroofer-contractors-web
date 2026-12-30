@@ -14,7 +14,7 @@ import { seo } from '@/lib/seo';
 
 export const metadata = seo({
   title: 'Roof Repair & Replacement in Dallas, GA | iRoofer',
-  description: 'Family-owned Dallas, GA roofer since 2019: repair, replacement, storm damage & drone inspections in Paulding County & west metro Atlanta. Call (470) 236-1410.',
+  description: 'Family-owned Dallas, GA roofer since 2019: repair, replacement, storm damage & free inspections in Paulding County & west metro Atlanta. Call (470) 236-1410.',
   path: '/',
 });
 
@@ -24,7 +24,7 @@ const primaryLinks = [
   { href: '/roof-repair-dallas-ga/', title: 'Roof Repair', body: 'Leaks, missing shingles, flashing, pipe boots and emergency tarping.' },
   { href: '/roof-replacement-dallas-ga/', title: 'Roof Replacement', body: 'Full tear-off to the deck and a new Owens Corning roof system.' },
   { href: '/storm-damage-roof-repair-dallas-ga/', title: 'Storm Damage Repair', body: 'Hail and wind damage photographed slope by slope; we can meet your adjuster.' },
-  { href: '/services/roof-inspection/', title: 'Roof Inspection', body: 'Free inspection with dated photos, including drone photos on steep roofs.' },
+  { href: '/services/roof-inspection/', title: 'Roof Inspection', body: 'Free inspection with dated photos of every problem we find.' },
   { href: '/gutter-repair-replacement-dallas-ga/', title: 'Gutters', body: 'Seamless gutter repair and replacement that moves water off the roof and away from the house.' },
   { href: '/emergency-roof-repair-dallas-ga/', title: 'Emergency Repair', body: 'Water coming in now? We tarp the opening when it is safe, then schedule the permanent fix.' },
   { href: '/metal-roofing-dallas-ga/', title: 'Metal Roofing', body: 'Metal roof options for Dallas homes, with the trade-offs explained in plain words.' },
@@ -95,7 +95,7 @@ export default function HomePage() {
             <span className="eyebrow">Dallas, GA · Paulding County · West Metro Atlanta</span>
             <h1>Dallas GA Roof Repair, Replacement &amp; Storm Damage <span className="stroke">— done local.</span></h1>
             <p className="hero-tagline">Strong Roofs. Smarter Homes.</p>
-            <p className="lead">iRoofer Contractors is a family-owned roofing contractor in Dallas, GA since 2019. Our crew checks your roof (by drone when it’s steep), puts the plan in writing, and stands behind the work: leak repair, a new roof, or help after hail or wind across Paulding County and west metro Atlanta.</p>
+            <p className="lead">iRoofer Contractors is a family-owned roofing contractor in Dallas, GA since 2019. Our crew checks your roof, puts the plan in writing, and stands behind the work: leak repair, a new roof, or help after hail or wind across Paulding County and west metro Atlanta.</p>
             <div className="hero-cta">
               <a className="btn btn-solid" href="/free-roof-check/">Get a Free Roof Check <span className="arr">→</span></a>
               <a className="btn btn-ghost" href={`tel:${brand.phone}`}>Call or text {brand.phone}</a>

@@ -57,7 +57,7 @@ export const newTownCopy = {
         },
         {
           "h": "Inspection first",
-          "p": "Every repair starts with a free [roof inspection](/services/roof-inspection/), including the attic when we can get in and a drone on roofs that aren't safe to walk. We install Owens Corning shingles as an Owens Corning Contractor Rewards member. Most repairs don't need a permit. If one turns structural, we check whether your address goes to the City of Mableton or Cobb County."
+          "p": "Every repair starts with a free [roof inspection](/services/roof-inspection/), including the attic when we can get in. We install Owens Corning shingles as an Owens Corning Contractor Rewards member. Most repairs don't need a permit. If one turns structural, we check whether your address goes to the City of Mableton or Cobb County."
         },
         {
           "h": "Storm damage, or time to replace?",
@@ -117,7 +117,7 @@ export const newTownCopy = {
         },
         {
           "h": "Inspection first",
-          "p": "Every repair starts with a free [roof inspection](/services/roof-inspection/). We use a drone on roofs that aren't safe to walk, and we install Owens Corning shingles as an Owens Corning Contractor Rewards member. Routine repairs usually don't need a permit. Structural work goes through Douglas County, and we handle it."
+          "p": "Every repair starts with a free [roof inspection](/services/roof-inspection/). We check the attic when we can get in, and we install Owens Corning shingles as an Owens Corning Contractor Rewards member. Routine repairs usually don't need a permit. Structural work goes through Douglas County, and we handle it."
         },
         {
           "h": "After a storm, or when it's time to replace",
@@ -169,7 +169,7 @@ export const newTownCopy = {
         },
         {
           "h": "Steep-slope repairs, done safely",
-          "p": "Many Roswell roofs are steeper than 8/12. A repair crew needs roof jacks and fall protection to work there, not just a ladder and good balance. That takes a little more setup, and we include it in the written quote. For the inspection itself, we use a drone on roofs that are too steep or too fragile to walk without risk."
+          "p": "Many Roswell roofs are steeper than 8/12. A repair crew needs roof jacks and fall protection to work there, not just a ladder and good balance. That takes a little more setup, and we include it in the written quote. For the inspection itself, we don't walk roofs that are too steep or too fragile to walk without risk."
         },
         {
           "h": "Repairs in the historic district",
@@ -177,7 +177,7 @@ export const newTownCopy = {
         },
         {
           "h": "Inspection first",
-          "p": "Every repair starts with a free [roof inspection](/services/roof-inspection/): attic, roof surface and drone photos where needed. We install Owens Corning shingles as an Owens Corning Contractor Rewards member, and we blend repair shingles as closely as today's colors allow."
+          "p": "Every repair starts with a free [roof inspection](/services/roof-inspection/): attic, roof surface and dated photos. We install Owens Corning shingles as an Owens Corning Contractor Rewards member, and we blend repair shingles as closely as today's colors allow."
         },
         {
           "h": "After a storm, or when repair stops making sense",
@@ -208,7 +208,7 @@ export const newTownCopy = {
       "sections": [
         {
           "h": "Leak diagnostics on a busy roofline",
-          "p": "Water on an Alpharetta ceiling may have entered three planes away. It can run down a valley, slip under a lapped shingle, and follow a rafter into a different room. We trace it from inside first, through the attic or a bonus-room access panel, then outside, working uphill from the stain. We use a drone to see planes we can't safely reach. We quote once we've found the entry point."
+          "p": "Water on an Alpharetta ceiling may have entered three planes away. It can run down a valley, slip under a lapped shingle, and follow a rafter into a different room. We trace it from inside first, through the attic or a bonus-room access panel, then outside, working uphill from the stain. We quote once we've found the entry point."
         },
         {
           "h": "Where Alpharetta roofs leak",
@@ -291,7 +291,7 @@ export const newTownCopy = {
         },
         {
           "h": "Inspection first, then the repair",
-          "p": "The [roof inspection](/services/roof-inspection/) costs nothing. Attic first, then the roof surface on foot or, for a steep or brittle roof, by drone. We work on houses only, and we install Owens Corning shingles as an Owens Corning Contractor Rewards member. When we patch, we pick the nearest color match still in production and show you how it blends."
+          "p": "The [roof inspection](/services/roof-inspection/) costs nothing. Attic first, then the roof surface on foot when it's safe. We work on houses only, and we install Owens Corning shingles as an Owens Corning Contractor Rewards member. When we patch, we pick the nearest color match still in production and show you how it blends."
         },
         {
           "h": "Repair or replace: a straight answer",
@@ -466,7 +466,7 @@ export const newTownCopy = {
         },
         {
           "h": "How the job runs",
-          "p": "Inspection and measuring, usually including drone photos of every plane → written proposal and staging plan → review or HOA approval if it applies → material delivery → tear-off to the deck → photos of any soft or damaged decking before we replace it → ice and water barrier in valleys and at the eaves, underlayment over the rest → flashing, vents and ventilation → shingles and ridge → cleanup → walkthrough with you and manufacturer warranty registration. We install Owens Corning shingles as an Owens Corning Contractor Rewards member. How long it takes depends on height, pitch, the number of roof planes and the weather. You get a realistic window at the estimate."
+          "p": "Inspection and measuring, with photos of every plane → written proposal and staging plan → review or HOA approval if it applies → material delivery → tear-off to the deck → photos of any soft or damaged decking before we replace it → ice and water barrier in valleys and at the eaves, underlayment over the rest → flashing, vents and ventilation → shingles and ridge → cleanup → walkthrough with you and manufacturer warranty registration. We install Owens Corning shingles as an Owens Corning Contractor Rewards member. How long it takes depends on height, pitch, the number of roof planes and the weather. You get a realistic window at the estimate."
         },
         {
           "h": "Storm-driven replacements and price",
@@ -501,7 +501,7 @@ export const newTownCopy = {
       "sections": [
         {
           "h": "A recent Alpharetta roof replacement",
-          "p": "In 2026 we finished a full replacement on a two-story stucco home in Alpharetta. The finished job included new gray architectural-style shingles, new ridge and hip caps, and new white gutters and fascia trim along the roof edges. We photographed it from the ground and by drone when the work was done. [See the photos and scope](/projects/#alpharetta-roof-replacement)."
+          "p": "In 2026 we finished a full replacement on a two-story stucco home in Alpharetta. The finished job included new gray architectural-style shingles, new ridge and hip caps, and new white gutters and fascia trim along the roof edges. We photographed it when the work was done. [See the photos and scope](/projects/#alpharetta-roof-replacement)."
         },
         {
           "h": "Roof-to-wall details on stucco and siding homes",
@@ -583,7 +583,7 @@ export const newTownCopy = {
           "h": "How a Canton replacement runs",
           "p": "Because Canton is a longer drive from our shop, we schedule the job as one block and tell you the dates in writing, so there's no guessing whether a crew is coming.",
           "blocks": [
-            "Inspection and measuring, often by drone, then a written proposal. You pick the material. Then tear-off to the deck. We photograph the bare deck and show you any soft or damaged wood before we replace it. After that comes underlayment and ice barrier, flashing and vents, then shingles and ridge. We run a magnetic sweep of the yard and driveway, haul off the old roof, and walk the finished job with you. How long it takes depends on the roof's size, pitch, layers, decking and the weather. We'll give you a realistic schedule instead of a guess."
+            "Inspection and measuring, then a written proposal. You pick the material. Then tear-off to the deck. We photograph the bare deck and show you any soft or damaged wood before we replace it. After that comes underlayment and ice barrier, flashing and vents, then shingles and ridge. We run a magnetic sweep of the yard and driveway, haul off the old roof, and walk the finished job with you. How long it takes depends on the roof's size, pitch, layers, decking and the weather. We'll give you a realistic schedule instead of a guess."
           ]
         },
         {
@@ -655,7 +655,7 @@ export const newTownCopy = {
         },
         {
           "h": "The photo record",
-          "p": "You get dated photos of each slope on a simple diagram, close-ups of torn and creased shingles and dented metal, attic photos when we can get in, and a plain written finding. We use a drone when walking the roof isn't safe or isn't useful. If there's no real storm damage, we say so. Our [Georgia hail damage roof checklist](/blog/georgia-hail-storm-roof-checklist/) covers what you can check from the ground first."
+          "p": "You get dated photos of each slope on a simple diagram, close-ups of torn and creased shingles and dented metal, attic photos when we can get in, and a plain written finding. If there's no real storm damage, we say so. Our [Georgia hail damage roof checklist](/blog/georgia-hail-storm-roof-checklist/) covers what you can check from the ground first."
         },
         {
           "h": "Insurance: our part and yours",
@@ -770,11 +770,11 @@ export const newTownCopy = {
       ]
     },
     "roswell": {
-      "intro": "After a storm in Roswell, the roof most likely to be damaged is also the hardest to check: a steep two-story elevation, wet, with dormers and a bonus-room tie-in. That's not a roof anyone should climb on a guess. iRoofer Contractors, a family-owned crew based in Dallas, GA since 2019, works Roswell on a regular route through north Fulton. We look at the roof first, often by drone, then document the damage, tarp it if it's open, and tell you plainly whether you have a claim. Call (470) 236-1410 or [book a free storm inspection](/contact/).",
+      "intro": "After a storm in Roswell, the roof most likely to be damaged is also the hardest to check: a steep two-story elevation, wet, with dormers and a bonus-room tie-in. That's not a roof anyone should climb on a guess. iRoofer Contractors, a family-owned crew based in Dallas, GA since 2019, works Roswell on a regular route through north Fulton. We look at the roof first, then document the damage, tarp it if it's open, and tell you plainly whether you have a claim. Call (470) 236-1410 or [book a free storm inspection](/contact/).",
       "sections": [
         {
           "h": "Why we fly first on Roswell roofs",
-          "p": "A large share of Roswell homes have pitches steeper than 8/12, and many are tall colonials from the mid-1980s on. Right after a storm, those slopes are slick, and loosened shingles can slide underfoot. A drone lets us photograph every plane, ridge and valley without adding foot traffic to a roof that's already damaged. When it's safe to go up, we set roof jacks and get close to the details a camera can't judge, like whether a creased tab will still lie flat or whether flashing has pulled away from a wall."
+          "p": "A large share of Roswell homes have pitches steeper than 8/12, and many are tall colonials from the mid-1980s on. Right after a storm, those slopes are slick, and loosened shingles can slide underfoot. We start from the attic, the eaves and the ground so we don't add foot traffic to a roof that's already damaged. When it's safe to go up, we set roof jacks and get close to the details a camera can't judge, like whether a creased tab will still lie flat or whether flashing has pulled away from a wall."
         },
         {
           "h": "What north Fulton storms do to homes here",
@@ -798,7 +798,7 @@ export const newTownCopy = {
               "items": [
                 "Document. Dated photos of every slope on a roof diagram, marked test squares, soft-metal dent photos, and attic photos when we can get in.",
                 "Scope. A written scope of work an adjuster can check against the same evidence.",
-                "Meet the adjuster. If you want us there, we walk the roof or review the drone set with your adjuster so the scope gets settled with photos in hand.",
+                "Meet the adjuster. If you want us there, we walk the roof or review the photo set with your adjuster so the scope gets settled with photos in hand.",
                 "Say so when there's no claim. If the damage won't support a claim, we tell you and quote the repair directly. That keeps you from spending a deductible on a claim that will likely be denied."
               ],
               "ordered": true
@@ -825,7 +825,7 @@ export const newTownCopy = {
       "faq": [
         {
           "q": "Can you inspect my steep Roswell roof right after a storm?",
-          "a": "Yes. We often start with a drone so nobody has to walk a wet, steep roof, then go up with roof jacks when it's safe."
+          "a": "Yes. We start from the attic, the eaves and the ground so nobody walks a wet, steep roof, then go up with roof jacks when it's safe."
         },
         {
           "q": "Will you help with my roof insurance claim?",
@@ -852,7 +852,7 @@ export const newTownCopy = {
           "h": "Storm damage on complex Alpharetta rooflines",
           "p": "A simple gable roof has two slopes to check. A typical Alpharetta two-story might have a dozen planes, plus the valleys and wall lines between them. Hail and wind don't hit them evenly. Slopes facing the storm take the hits, while sheltered planes can look untouched. That's why we photograph every plane, not just the front, and plot each photo on a roof diagram so you and your adjuster can see exactly where the damage is.",
           "blocks": [
-            "We fly a drone over the whole roof, then get up close where it's safe. On a recent Alpharetta replacement, a top-down drone photo showed every roof plane and pipe in one frame. That's the kind of view that keeps a complicated roof from being under-documented. [See the Alpharetta project photos](/projects/#alpharetta-roof-replacement)."
+            "We photograph every slope we can safely reach and get up close where it's safe. On a recent Alpharetta replacement, a top-down photo showed every roof plane and pipe in one frame. That's the kind of view that keeps a complicated roof from being under-documented. [See the Alpharetta project photos](/projects/#alpharetta-roof-replacement)."
           ]
         },
         {
@@ -944,8 +944,8 @@ export const newTownCopy = {
           "p": "Census estimates for 2020 to 2024 put Canton's median home at 2005 construction. That makes it one of the youngest housing markets we serve. A lot of owners here assume a roof that young came through fine because nothing is dripping. A shingle with a cracked mat keeps losing its protective granules, and when it finally lets water through, nobody connects the drip to a storm from two seasons ago. If a hail storm crossed your street and your roof hasn't been looked at, a free inspection gives you a dated record either way."
         },
         {
-          "h": "Drone inspections and the photo report",
-          "p": "On steep roofs, wet roofs, or roofs where a walk would do more harm than good, we fly a drone over every slope. When walking is safe, we get up close. Either way you get the same report:",
+          "h": "The photo report",
+          "p": "On steep roofs, wet roofs, or roofs where a walk would do more harm than good, we start from the attic, the eaves and the ground. When walking is safe, we get up close. Either way you get the same report:",
           "blocks": [
             {
               "items": [
@@ -993,8 +993,8 @@ export const newTownCopy = {
           "a": "It depends on whether the parcel is inside Canton city limits or in unincorporated Cherokee County. We confirm it for your address and handle the permit when the work requires one."
         },
         {
-          "q": "Will someone walk on my roof, or do you fly a drone?",
-          "a": "Both, depending on the roof. Right after a storm, a steep or soaked roof gets the drone first. When footing is safe, we go up and mark test squares by hand."
+          "q": "Will someone walk on my roof?",
+          "a": "Yes, when it's safe. Right after a storm, a steep or soaked roof gets checked from the attic, the eaves and the ground first. When footing is safe, we go up and mark test squares by hand."
         },
         {
           "q": "Can you guarantee my claim gets approved?",

@@ -12,7 +12,7 @@ import CopySection from '@/components/CopySection';
 
 export const metadata = seo({
   title: "Storm Damage Roof Repair in Roswell, GA | iRoofer",
-  description: "Storm damage roofing in Roswell, GA: drone inspections of steep two-story roofs, dated photos, written scopes, roof insurance claim help. (470) 236-1410.",
+  description: "Storm damage roofing in Roswell, GA: inspections of steep two-story roofs, dated photos, written scopes, roof insurance claim help. (470) 236-1410.",
   path: '/storm-damage-roof-repair-roswell',
 });
 

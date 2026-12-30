@@ -12,7 +12,7 @@ import CopySection from '@/components/CopySection';
 
 export const metadata = seo({
   title: "Storm Damage Roof Repair in Alpharetta, GA | iRoofer",
-  description: "Storm and hail damage roof repair in Alpharetta, GA: drone photo reports for complex rooflines, shingle-match notes, HOA-ready scopes, adjuster meetings.",
+  description: "Storm and hail damage roof repair in Alpharetta, GA: photo reports for complex rooflines, shingle-match notes, HOA-ready scopes, adjuster meetings.",
   path: '/storm-damage-roof-repair-alpharetta',
 });
 

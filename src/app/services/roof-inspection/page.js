@@ -9,7 +9,7 @@ import { FaqSchema } from '@/components/LocalSeo';
 
 export const metadata = seo({
   title: "Free Roof Inspection in Dallas, GA | iRoofer Contractors",
-  description: "Free roof inspection in Dallas, GA and West Metro Atlanta: on-roof or drone check, photo documentation, and a plain-English report. Call (470) 236-1410.",
+  description: "Free roof inspection in Dallas, GA and West Metro Atlanta: on-roof check, photo documentation, and a plain-English report. Call (470) 236-1410.",
   path: '/services/roof-inspection',
 });
 
@@ -17,7 +17,7 @@ const intro = "A roof can look fine from the driveway and still have lifted flas
 const sections = [
   {
     "h": "What we check on the roof",
-    "p": "Shingles for missing, creased, or bruised tabs; flashing at chimneys, walls, and valleys; pipe boots and vents; ridge and starter courses; and soft spots in the decking. When the roof is too steep or fragile to walk, we use a drone to get close-up photos without risking more damage."
+    "p": "Shingles for missing, creased, or bruised tabs; flashing at chimneys, walls, and valleys; pipe boots and vents; ridge and starter courses; and soft spots in the decking. When the roof is too steep or fragile to walk, we inspect from the attic, the eaves and the ground so we don't cause more damage."
   },
   {
     "h": "What we check below the roof",
@@ -42,8 +42,8 @@ const faqs = [
     "a": "They are. Inspections are free and come with no obligation to hire us for the work."
   },
   {
-    "q": "Do you use drones?",
-    "a": "Yes, when it helps. Drones get close-up photos of steep or fragile roofs without walking on them. On most roofs we also inspect in person."
+    "q": "What if my roof is too steep to walk?",
+    "a": "We don't walk a roof that isn't safe. We check it from the attic, the eaves and the ground first, and go up only when the footing is safe. On most roofs we inspect in person."
   },
   {
     "q": "Will you help with my insurance claim?",
