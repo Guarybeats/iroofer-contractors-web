@@ -2,16 +2,55 @@ import Link from 'next/link';
 import QuoteForm from '@/components/QuoteForm';
 import FreeRoofCheckCta from '@/components/FreeRoofCheckCta';
 import { brand } from '@/lib/brand';
-import { seo } from '@/lib/seo';
+import { seo, absoluteUrl } from '@/lib/seo';
 import { FaqSchema } from '@/components/LocalSeo';
 import { renderInline } from '@/components/InlineText';
 
+const PATH = '/emergency-roof-repair-dallas-ga';
+
 export const metadata = seo({
-  title: 'Emergency Roof Repair in Dallas, GA & West Metro | iRoofer',
+  title: 'Emergency Roof Tarp & Repair in Dallas, GA | iRoofer',
   description:
-    'Water coming in? Call (470) 236-1410. Our Dallas crew tarps active leaks and storm openings when the schedule allows, then fixes the roof for good.',
-  path: '/emergency-roof-repair-dallas-ga',
+    'iRoofer Contractors installs emergency roof tarps in Dallas, Georgia. Call (470) 236-1410. We tarp active leaks when the schedule and conditions allow, then fix the roof for good.',
+  path: PATH,
 });
+
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  '@id': `${absoluteUrl(PATH)}#service`,
+  name: 'Emergency Roof Tarp and Repair in Dallas, GA',
+  serviceType: 'Emergency roof tarping',
+  url: absoluteUrl(PATH),
+  description:
+    'iRoofer Contractors installs emergency roof tarps in Dallas, Georgia and the west metro when it is safe. Call (470) 236-1410.',
+  provider: { '@id': `${brand.url}/#business` },
+  areaServed: [
+    { '@type': 'City', name: 'Dallas', containedInPlace: { '@type': 'AdministrativeArea', name: 'Paulding County' } },
+    { '@type': 'City', name: 'Hiram', containedInPlace: { '@type': 'AdministrativeArea', name: 'Paulding County' } },
+    { '@type': 'City', name: 'Douglasville' },
+    { '@type': 'City', name: 'Powder Springs' },
+    { '@type': 'City', name: 'Austell' },
+    { '@type': 'City', name: 'Marietta' },
+    { '@type': 'City', name: 'Kennesaw' },
+    { '@type': 'City', name: 'Acworth' },
+    { '@type': 'AdministrativeArea', name: 'Paulding County' },
+  ],
+  hoursAvailable: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '09:00',
+      closes: '19:00',
+    },
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: 'Saturday',
+      opens: '09:00',
+      closes: '17:00',
+    },
+  ],
+};
 
 const steps = [
   'Do NOT climb on a damaged roof. Storm damage is often hard to see from the ground.',
@@ -31,6 +70,26 @@ const process = [
 
 const emergencyFaqs = [
   {
+    q: 'Do you install emergency roof tarps in Dallas, GA?',
+    a: 'Yes. iRoofer Contractors installs emergency roof tarps in Dallas, Georgia and the west metro when it is safe. Call (470) 236-1410. We give an honest arrival window; we do not promise a set response time.',
+  },
+  {
+    q: 'What should I do when a storm damages my roof?',
+    a: 'Stay off the roof. Move belongings away from active drips, put down buckets, and take photos from the ground of the roof, debris, and any stains inside. Then call (470) 236-1410 and tell us if water is coming in. If water is near lights or outlets, turn off power to that area at the breaker only if you can do it safely.',
+  },
+  {
+    q: 'How does a tarp prevent further damage?',
+    a: 'A properly secured emergency tarp covers the opening so more rain does not keep soaking the decking, insulation, and ceilings. It is a temporary cover, not the permanent repair. After the tarp is on, we photograph the damage and put the lasting fix in writing.',
+  },
+  {
+    q: 'How fast can you tarp my roof?',
+    a: 'We do not promise a set arrival time. When you call (470) 236-1410, we give you an honest window based on our schedule, the weather, and whether it is safe to get on the roof. Active leaks go ahead of routine work. Our hours are Mon–Fri 9–7 and Sat 9–5. We are closed Sunday.',
+  },
+  {
+    q: 'Which cities do you cover for emergency tarping?',
+    a: 'iRoofer Contractors installs emergency roof tarps from our Dallas, GA shop for Dallas, Hiram, Douglasville, Powder Springs, Austell, Marietta, Kennesaw, and Acworth, plus the other west-metro towns we serve. Call (470) 236-1410 and give us the address. Active leaks come first.',
+  },
+  {
     q: 'Can you promise to be here within the hour?',
     a: 'No. We come as fast as our schedule and the weather allow, and we give you an honest arrival time when you call.',
   },
@@ -43,10 +102,6 @@ const emergencyFaqs = [
     a: 'Our hours are Mon–Fri 9–7 and Sat 9–5. We are closed Sunday. Active leaks and storm damage go to the front of the line. We help as soon as our schedule allows. Call (470) 236-1410 and tell us if water is coming in now.',
   },
   {
-    q: 'How fast can you tarp my roof?',
-    a: 'Often, yes, if the roof is open or leaking and it is safe to get up. The full fix comes once the plan is clear.',
-  },
-  {
     q: 'Is emergency work always a full roof replacement?',
     a: 'No. Many emergencies just need a tarp and a small repair. We only suggest a new roof when the roof truly needs it.',
   },
@@ -56,7 +111,7 @@ const emergencyFaqs = [
   },
   {
     q: 'Do you cover emergencies outside Dallas?',
-    a: 'Yes, in the towns we serve: Hiram, Douglasville, Powder Springs, Marietta, Kennesaw, Acworth, Austell and more. Call (470) 236-1410 and give us the address. Active leaks come first.',
+    a: 'Yes, in the towns we serve: Dallas, Hiram, Douglasville, Powder Springs, Austell, Marietta, Kennesaw, Acworth and more. Call (470) 236-1410 and give us the address. Active leaks come first.',
   },
 ];
 
@@ -91,16 +146,16 @@ export default function EmergencyPage() {
                   marginTop: 8,
                 }}
               >
-                Emergency Roof Repair in Dallas, GA
+                Emergency Roof Tarp & Repair in Dallas, GA
               </h1>
               <p style={{ color: '#52606b', fontSize: '1.1rem', marginTop: 14, maxWidth: 680 }}>
-                When water is coming in, stop the rain first. iRoofer Contractors is family-owned in Dallas since 2019. We put active leaks first and tarp them when needed. Then we move to{' '}
+                iRoofer Contractors installs emergency roof tarps in Dallas, Georgia. When water is coming in, we put the leak first and cover the opening when it is safe. Then we move to{' '}
                 <Link href="/roof-repair-dallas-ga/" style={{ color: 'var(--orange)', fontWeight: 700 }}>permanent roof repair</Link>
                 {' '}or{' '}
                 <Link href="/storm-damage-roof-repair-dallas-ga/" style={{ color: 'var(--orange)', fontWeight: 700 }}>storm damage photos and paperwork</Link>.
-                Call <strong>(470) 236-1410</strong> now or{' '}
+                {' '}Call <strong>(470) 236-1410</strong> now or{' '}
                 <Link href="/contact/" style={{ color: 'var(--orange)', fontWeight: 700 }}>request help online</Link>.
-                We won’t make up a time we can’t keep. We give you an honest window and get a tarp on as soon as it’s safe.
+                {' '}We won’t make up a time we can’t keep. We give you an honest window and get a tarp on as soon as it’s safe.
               </p>
 
               <div className="cta" style={{ marginTop: 28 }}>
@@ -184,17 +239,22 @@ export default function EmergencyPage() {
               It’s an emergency when water is coming into the house. It’s also an emergency when a tree or limb has punched a hole in the roof, wind has peeled back a row of shingles, or a ceiling stain is growing during a storm. In Dallas and Paulding County, a quick storm can turn one loose shingle into a wet attic in one afternoon.
             </p>
             <p style={{ color: '#52606b', fontSize: '1.02rem', marginTop: 12, lineHeight: 1.75 }}>
+              An emergency tarp covers the opening so more rain does not keep soaking the decking, insulation, and ceilings. It buys time for the lasting repair. It is not the final fix. For what to expect when we come out, see our{' '}
+              <Link href="/blog/emergency-roof-tarping-dallas/" style={{ color: 'var(--orange)', fontWeight: 700 }}>emergency roof tarping guide</Link>.
+            </p>
+            <p style={{ color: '#52606b', fontSize: '1.02rem', marginTop: 12, lineHeight: 1.75 }}>
               We offer emergency roof repair as soon as our schedule allows and it is safe. If we can&apos;t come right away, we give you a real time and tips to protect your home. Call {brand.phone} as soon as you can after the storm.
             </p>
             <p style={{ color: '#52606b', fontSize: '1.02rem', marginTop: 12, lineHeight: 1.75 }}>
               <strong>Outside Dallas?</strong> We cover the same west-metro cities from our shop in Dallas, GA. Storm and emergency details for nearby cities:{' '}
               {[
-                ['/storm-damage-roof-repair-kennesaw/', 'Kennesaw'],
-                ['/storm-damage-roof-repair-douglasville/', 'Douglasville'],
-                ['/storm-damage-roof-repair-marietta/', 'Marietta'],
                 ['/storm-damage-roof-repair-hiram/', 'Hiram'],
-                ['/storm-damage-roof-repair-acworth/', 'Acworth'],
+                ['/storm-damage-roof-repair-douglasville/', 'Douglasville'],
                 ['/storm-damage-roof-repair-powder-springs/', 'Powder Springs'],
+                ['/storm-damage-roof-repair-austell/', 'Austell'],
+                ['/storm-damage-roof-repair-marietta/', 'Marietta'],
+                ['/storm-damage-roof-repair-kennesaw/', 'Kennesaw'],
+                ['/storm-damage-roof-repair-acworth/', 'Acworth'],
               ].map(([href, label], i, arr) => (
                 <span key={href}>
                   <Link href={href} style={{ color: 'var(--orange)', fontWeight: 700 }}>{label}</Link>
@@ -277,6 +337,10 @@ export default function EmergencyPage() {
         </div>
       </section>
 
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
       <FaqSchema faq={emergencyFaqs} />
     </>
   );
