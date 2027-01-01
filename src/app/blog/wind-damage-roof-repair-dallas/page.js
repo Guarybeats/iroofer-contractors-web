@@ -45,7 +45,7 @@ export default function BlogPostPage() {
 
           <div className="post-body rv">
             <p>
-              After a windy night in Dallas or west metro Atlanta, homeowners usually want two answers: Is the roof still protecting the house? And do I need a repair — or a claim? iRoofer Contractors is the local crew in Dallas, GA: family-owned since 2019.
+              <strong>Wind damage roof repair fixes shingles that wind lifted, creased or tore off, ridge cap that opened, and flashing that worked loose.</strong> A few damaged spots are usually a repair. Uplift spread across several slopes can point to replacement. After a windy night in Dallas or west metro Atlanta, homeowners usually want two answers: Is the roof still protecting the house? And do I need a repair — or a claim? iRoofer Contractors is the local crew in Dallas, GA: family-owned since 2019.
             </p>
             <p>
               Ready to talk about your roof? {' '}
@@ -53,7 +53,7 @@ export default function BlogPostPage() {
               {' '}or call <a href={`tel:${brand.phone}`}>{brand.phone}</a>.
             </p>
 
-            <h2>What wind actually does to asphalt roofs here</h2>
+            <h2>Signs of wind damage: what wind actually does to asphalt roofs here</h2>
             <p>Wind rarely “peels the whole house” in one neat sheet. More often we see:</p>
             <ul>
               <li>Lifted or missing tabs on the windward slopes</li>

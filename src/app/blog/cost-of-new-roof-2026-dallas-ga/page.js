@@ -6,7 +6,7 @@ import BlogPostingSchema from '@/components/BlogPostingSchema';
 import { brand } from '@/lib/brand';
 
 const URL = 'https://iroofercontractors.com/blog/cost-of-new-roof-2026-dallas-ga/';
-const TITLE = 'New Roof Cost in Dallas, GA (2026 Guide)';
+const TITLE = 'New Roof Cost in Dallas, GA (2027 Guide)';
 const DESC =
   'What drives the cost of a new roof in Dallas, GA: size, pitch, layers, decking, materials and access — and how to get a written figure after an inspection.';
 
@@ -47,7 +47,7 @@ export default function BlogPostPage() {
             <p className="byline">
               By iRoofer Contractors
             </p>
-            <p className="meta">Updated October 2026 · {post.readTime}</p>
+            <p className="meta">Updated January 2027 · {post.readTime}</p>
             <PriceDisclaimer />
           </div>
 

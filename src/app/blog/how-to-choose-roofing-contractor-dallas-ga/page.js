@@ -45,6 +45,7 @@ export default function BlogPostPage() {
 
           <div className="post-body rv">
             <p>After every major storm in North Georgia, out-of-state "storm chasers" flood Dallas neighborhoods with magnetic signs and high-pressure sales. Some do decent work. Many disappear before the first leak. Here's how to tell the difference.</p>
+            <p><strong>The best roofing contractor for your home in Dallas, GA is one you can check:</strong> a local company with an address you can visit, paperwork it will show you, a written scope before work starts, and people who still answer the phone after the job. The red flags and questions below help you compare roofers on those points.</p>
 
             <h2>7 Red Flags — Walk Away If You Hear These</h2>
             <ol>
@@ -65,6 +66,19 @@ export default function BlogPostPage() {
               <li><strong>"What's your workmanship warranty, and is it transferable?"</strong> Get the terms in writing and ask whether they transfer if you sell.</li>
               <li><strong>"Can you provide a written scope of work with line-item pricing?"</strong> A single lump-sum "roof replacement" line hides change orders. Demand detail.</li>
             </ol>
+
+            <h2>Questions to Ask the Best Roofing Contractors in Dallas, GA</h2>
+            <p>Use the same list with every roofer you talk to, so you can compare the answers side by side:</p>
+            <ul>
+              <li>Where is your local office, and how long have you worked in Dallas and Paulding County?</li>
+              <li>Will you inspect the roof in person and show me photos of what you find?</li>
+              <li>Will I get a written scope that lists tear-off, decking, underlayment, flashing, ventilation and cleanup?</li>
+              <li>How do you handle decking that turns out to be soft or damaged once the old roof is off?</li>
+              <li>Who will be my contact on the job, and how do I reach them?</li>
+              <li>Will you pull any permit the county requires, and will I get the inspection sign-off?</li>
+              <li>What manufacturer warranty comes with the shingles, and who registers it?</li>
+              <li>How do you protect the yard and clean up nails when the job is done?</li>
+            </ul>
 
             <h2>Verify Before You Hire</h2>
             <ul>

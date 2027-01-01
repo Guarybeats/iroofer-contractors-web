@@ -92,6 +92,20 @@ export default function FreeRoofCheckPage() {
           </div>
 
           <div className="rv" style={{ marginTop: 56, maxWidth: 780 }}>
+            <span className="eyebrow dark">Repair or replacement estimate</span>
+            <h2 style={{ fontSize: 'clamp(1.8rem,3.6vw,2.6rem)', fontWeight: 900 }}>Roof repair estimates and storm damage estimates</h2>
+            <p style={{ color: '#52606b', lineHeight: 1.75, marginTop: 10 }}>
+              The check is the first step toward a repair estimate, a replacement estimate, or a storm damage estimate after hail or wind.
+              We look at the roof in person, because a leak source, lifted shingles or hail bruising can be hard to judge from the ground.
+              Afterward you get the photos, the written summary, and, if work is needed, a written price for that work.
+            </p>
+            <p style={{ color: '#52606b', lineHeight: 1.75, marginTop: 10 }}>
+              If a storm caused the damage, see <Link href="/storm-damage-roof-repair-dallas-ga/" style={{ color: 'var(--orange)', fontWeight: 700 }}>storm damage roof repair</Link>.
+              For smaller problems, see <Link href="/roof-repair-dallas-ga/" style={{ color: 'var(--orange)', fontWeight: 700 }}>roof repair in Dallas, GA</Link>.
+            </p>
+          </div>
+
+          <div className="rv" style={{ marginTop: 56, maxWidth: 780 }}>
             <span className="eyebrow dark">What you get</span>
             <h2 style={{ fontSize: 'clamp(1.8rem,3.6vw,2.6rem)', fontWeight: 900 }}>Photos and a written summary</h2>
             <p style={{ color: '#52606b', lineHeight: 1.75, marginTop: 10 }}>
@@ -128,6 +142,9 @@ export default function FreeRoofCheckPage() {
               <li>We call you back to pick a time that works.</li>
               <li>We check your roof and send you photos and a written summary.</li>
             </ol>
+            <p style={{ color: '#52606b', marginTop: 12 }}>
+              You can call, text or send the form during our hours: Monday to Friday, 9 AM to 7 PM, and Saturday, 9 AM to 5 PM. We are closed on Sunday.
+            </p>
             <p style={{ color: '#52606b', marginTop: 12 }}>
               Water coming in right now? Call us and say so. See <Link href="/emergency-roof-repair-dallas-ga/" style={{ color: 'var(--orange)', fontWeight: 700 }}>emergency roof repair</Link>.
             </p>

@@ -84,6 +84,41 @@ export default function BlogPostPage() {
               </li>
             </ol>
 
+            <h2>Cost factors at a glance</h2>
+            <p>
+              How much does a new roof cost in Dallas, GA? It depends on the factors below. This table shows which way each one pushes the price. It is not a price list.
+            </p>
+            <div style={{ overflowX: 'auto' }}>
+              <table style={{ width: '100%', borderCollapse: 'collapse', margin: '12px 0 20px', fontSize: '.95rem' }}>
+                <thead>
+                  <tr>
+                    <th scope="col" style={{ textAlign: 'left', borderBottom: '2px solid rgba(22,29,37,.15)', padding: '8px 10px' }}>Factor</th>
+                    <th scope="col" style={{ textAlign: 'left', borderBottom: '2px solid rgba(22,29,37,.15)', padding: '8px 10px' }}>How it affects the price</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ['Roof size (squares)', 'A larger roof needs more material and labor.'],
+                    ['Pitch and complexity', 'Steep roofs, valleys, dormers and multiple levels add labor, flashing and safety setup.'],
+                    ['Layers to tear off', 'A second layer of old shingles means a heavier tear-off and more disposal. A roof that already has two layers has to come off under the residential code.'],
+                    ['Decking condition', 'Soft or damaged sheathing found at tear-off has to be replaced before the new roof goes on.'],
+                    ['Material', 'Three-tab, architectural shingles, premium shingles and metal are different products at different price points.'],
+                    ['Flashing, vents and ventilation', 'Chimneys, skylights, walls, pipe boots and ventilation upgrades are scoped one by one.'],
+                    ['Access and site', 'Driveway space for the dumpster, landscaping to protect and nearby trees all affect the job.'],
+                    ['Permits', 'Whether a permit is needed depends on the city or county and the scope of work.'],
+                  ].map(([f, d]) => (
+                    <tr key={f}>
+                      <td style={{ borderBottom: '1px solid rgba(22,29,37,.1)', padding: '8px 10px', verticalAlign: 'top' }}><strong>{f}</strong></td>
+                      <td style={{ borderBottom: '1px solid rgba(22,29,37,.1)', padding: '8px 10px', verticalAlign: 'top' }}>{d}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p>
+              For a step-by-step look at the job itself, see <Link href="/roof-replacement-process-what-to-expect/" style={{ color: 'var(--orange)' }}>what to expect on roof replacement day</Link>.
+            </p>
+
             <h2>Repair vs replace (cost mindset)</h2>
             <p>
               Sometimes a targeted{' '}

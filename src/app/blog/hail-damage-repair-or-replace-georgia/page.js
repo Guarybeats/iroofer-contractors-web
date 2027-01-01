@@ -14,14 +14,14 @@ export const metadata = {
     images: [{ url: OG_IMAGE, alt: 'New roof on a home by iRoofer Contractors', width: 1200, height: 630 }],
     url: 'https://iroofercontractors.com/blog/hail-damage-repair-or-replace-georgia/',
   },
-  title: "Hail Damage in Georgia: Repair or Replace Your Roof?",
+  title: "Hail Damage Roof Replacement in Georgia: Repair or Replace Your Roof?",
   description:
-    "Hail hit your Georgia roof? When a repair is enough, when replacement makes sense, and what photos your adjuster needs. Free inspection in Dallas, GA.",
+    "Hail hit your Georgia roof? When a repair is enough, when a hail damage roof replacement makes sense, and what photos your adjuster needs. Free inspection in Dallas, GA.",
 };
 
 const post = {
   slug: 'hail-damage-repair-or-replace-georgia',
-  title: "Hail Damage in Georgia: Repair or Replace Your Roof?",
+  title: "Hail Damage Roof Replacement in Georgia: Repair or Replace Your Roof?",
   date: 'November 2026',
   readTime: '6 min read',
   category: 'Storm Damage',
@@ -82,6 +82,24 @@ export default function BlogPostPage() {
               <li>The decking underneath has gone soft</li>
               <li>Your shingles are discontinued and a patch would not match</li>
             </ul>
+
+            <h2>Hail damage roof replacement: the steps</h2>
+            <p>
+              When the inspection shows hail damage across the roof, a hail damage roof replacement follows the same order as the full replacements we do in Dallas, GA:
+            </p>
+            <ol>
+              <li><strong>Inspection and written proposal.</strong> We photograph each slope, measure the roof, and put the scope in writing. This is when you pick the shingle.</li>
+              <li><strong>Tear-off to the deck.</strong> The old shingles come off so the wood underneath can be checked. Under the residential code, a roof that already has two layers has to come off rather than be covered again.</li>
+              <li><strong>Decking.</strong> Soft or damaged decking is replaced, and we show you first.</li>
+              <li><strong>Leak barrier and underlayment.</strong> Leak barrier goes at the edges and in the valleys, with underlayment over the whole roof.</li>
+              <li><strong>Flashing, drip edge and vents.</strong> These get replaced along with the shingles, since hail can dent or loosen them too.</li>
+              <li><strong>Shingles and ridge.</strong> The new shingles go on, then the ridge.</li>
+              <li><strong>Cleanup and walkthrough.</strong> We do a magnet sweep for nails, haul off the old roofing, and walk the finished roof with you. We register the manufacturer warranty in your name.</li>
+            </ol>
+            <p>
+              Timing depends on roof size, pitch, decking and weather, and we give you the schedule in writing before we start.
+              For the full walkthrough, see <Link href="/roof-replacement-dallas-ga/" style={{ color: 'var(--orange)', fontWeight: 700 }}>roof replacement in Dallas, GA</Link>.
+            </p>
             <h2>Repair or replace: the questions that decide it</h2>
             <ol>
               <li><strong>How many slopes took hits?</strong> One slope with scattered bruises is usually a repair. Hits on most slopes point toward replacement.</li>
