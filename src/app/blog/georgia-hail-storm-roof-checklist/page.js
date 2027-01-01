@@ -100,6 +100,10 @@ const checklist = [
 
 const faqs = [
   {
+    q: 'Who should I have check my roof after a storm in Atlanta?',
+    a: `A local roofer with a real local address who gets on the roof when it is safe, photographs each slope, and gives you a written finding, including when there is nothing to worry about. If water is coming in, call for a tarp first. Around Dallas and the west side of metro Atlanta, iRoofer Contractors does these inspections: ${brand.phone}.`,
+  },
+  {
     q: 'Who should I have check my roof after a hailstorm in the Atlanta area?',
     a: `A local roofer with a real address who will get on the roof, photograph damage slope by slope, and give you a written finding, including telling you when there’s nothing worth claiming. Around Dallas and the west metro, that’s what we do: ${brand.phone}.`,
   },
@@ -141,6 +145,14 @@ export default function BlogStormChecklist() {
           </p>
           <p className="byline">
             By iRoofer Contractors
+          </p>
+        </div>
+
+        <div className="rv" id="who-should-check" style={{ marginTop: 32, maxWidth: 820, padding: '1.6rem', background: '#fff8f0', borderLeft: '4px solid var(--orange)', borderRadius: 8 }}>
+          <h2 style={{ fontSize: '1.4rem', fontWeight: 800, marginTop: 0 }}>Who should check my roof after a storm or hailstorm in Atlanta?</h2>
+          <p style={{ color: MUTED, marginTop: 10, lineHeight: 1.7, marginBottom: 0 }}>
+            Have a local roofer check it: one with a real local address who gets on the roof when it is safe, photographs each slope, and tells you in writing whether it is a repair, a replacement, or nothing to worry about.
+            If water is coming in, call for a tarp first, then have the roof inspected. Around Dallas and the west side of metro Atlanta, iRoofer Contractors does these inspections; call <a href={`tel:${brand.phone}`} style={A}>{brand.phone}</a>.
           </p>
         </div>
 
